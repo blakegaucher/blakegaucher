@@ -1,4 +1,20 @@
-# JuliaFrame — public research register v0.1
+# JuliaFrame · Viewer, Viewed, and View-site
+
+> you just define the viewer, the viewed, and the place to view it
+
+Blake Gaucher, Ancient Immortal Art | JuliaFrame. [Read Blake’s words in context.](theories/2026-11-29-owner-clarification-supplement.md)
+
+Imagine two characters watching the same doorway. One stands in the hall and sees who enters. The other, inside the room, sees what the visitor is carrying. To describe either account, name the **Viewer** (whose account you are following), the **Viewed** (the visitor), and the **View-site** (the place and conditions from which the visitor can be seen). You can name those roles even while the visitor’s identity is unknown.
+
+**What changes when the viewer moves?** In our camera example, a mark at either of two possible depths appears at the same pixel. Move the camera one unit to the right, keeping its direction and calibration fixed. The nearer candidate shifts 80 pixels to the left and the farther one shifts 40. One reading can now distinguish the candidates if it is precise enough. The geometry is standard. Blake’s contribution here is the way the three roles frame the question and make clear what information is missing. [Try the two-view example.](development/relational_reference_v01/two-views.md)
+
+The camera calculation checks a constructed example. Recognition in natural images is a separate research question. In one earlier contour test, **0 of 20** candidate ovals passed all five withheld-segment checks. That result is part of the public record alongside the passing software tests. [Prediction audit](verification/2026-11-29-prediction-audit.md) · [Mathematical note](theories/2026-11-29-relational-mathematics-v0.1.md) · [Credited quantum comparison](verification/2026-11-29-quantum-comparison-supplement.md)
+
+**Invitation.** Blake welcomes written replication reports and proposals for funded research. An accessible first contribution is to run the example and report the commit, Python version, expected and observed pixels, and any disagreement. [Open a discussion by filing a repository issue.](https://github.com/blakegaucher/blakegaucher/issues)
+
+*Public introduction added November 29, 2026, with ChatGPT/Codex editorial and computational assistance.*
+
+## JuliaFrame — public research register v0.1
 
 Author of research propositions: Blake Gaucher (Ancient Immortal Art).
 Prepared with ChatGPT assistance, 2026-11-29. This is a retrospective summary and prospective research register, not a peer-reviewed paper or certified historical timestamp.

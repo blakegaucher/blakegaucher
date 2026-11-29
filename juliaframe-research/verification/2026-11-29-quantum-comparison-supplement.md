@@ -63,10 +63,10 @@ The familiar GHZ and W examples have a long prior literature, including [Dür, V
 
 | Constructed state | Expected diagnostic | Lesson |
 | --- | ---: | --- |
-| $|000\rangle$ | $0$ | Three subsystems can be fully separable. |
+| $\lvert 000\rangle$ | $0$ | Three subsystems can be fully separable. |
 | Bell pair on $AB$, product state on $C$ | $0$ | A connected pair does not imply all-party entanglement. |
-| $(|000\rangle+|111\rangle)/\sqrt2$ | $1$ | Standard GHZ fixture. |
-| $(|001\rangle+|010\rangle+|100\rangle)/\sqrt3$ | $8/9$ | Standard W fixture. |
+| $(\lvert 000\rangle+\lvert 111\rangle)/\sqrt{2}$ | $1$ | Standard GHZ fixture. |
+| $(\lvert 001\rangle+\lvert 010\rangle+\lvert 100\rangle)/\sqrt{3}$ | $8/9$ | Standard W fixture. |
 
 The [new teaching code](../development/relational_reference_v01/quantum_contrast.py) calculates these reductions and checks phase/local-basis invariance. It does **not** implement the new preprint's entanglement functions. Near-zero floating-point values need numerical care. The input must be pure and normalized.
 

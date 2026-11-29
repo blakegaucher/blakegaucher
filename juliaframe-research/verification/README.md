@@ -14,7 +14,7 @@ Evidence classes used in this archive:
 
 Read the [session results](2026-11-29-results.md), [source index](2026-11-29-source-index.md), [prediction audit](2026-11-29-prediction-audit.md), [external comparison](2026-11-29-external-comparison.md), and [correction record](2026-11-29-corrections.md).
 
-For release integrity, run from the repository root:
+In a checkout of the [first release, `a385d4d`](https://github.com/blakegaucher/blakegaucher/tree/a385d4d1fa6fa126d77496103a0cd6dfa2563f1a/juliaframe-research), run from the repository root:
 
 ```sh
 sha256sum -c juliaframe-research/verification/releases/2026-11-29/SHA256SUMS
@@ -31,7 +31,7 @@ Blake Gaucher welcomes written proposals for independent replication, computer-v
 
 Read the [publication review](2026-11-29-publication-reanalysis.md), [quantum comparison side note](2026-11-29-quantum-comparison-supplement.md) and [supplemental correction log](2026-11-29-correction-supplement.md). The primary preprint has now been identified and read; the earlier comparison remains a dated account of the first session.
 
-The earlier checksum command above applies to commit **a385d4d1fa6fa126d77496103a0cd6dfa2563f1a**. Append-only index updates change current file hashes, so check a historical manifest in a checkout of its matching publication commit. No old manifest was rewritten. For the new supplement at its publication commit, run:
+Later edits to an index change its checksum. Use each manifest in a checkout of the version it describes. For the [mathematical supplement, `51c5bc1`](https://github.com/blakegaucher/blakegaucher/tree/51c5bc1751df37b1ae724a7a34f4ca2582f75cd0/juliaframe-research), run from the repository root:
 
 ```sh
 sha256sum -c juliaframe-research/verification/releases/2026-11-29-supplement/SHA256SUMS
@@ -39,4 +39,17 @@ python3 -m unittest discover -s juliaframe-research/development/relational_refer
 ```
 
 The supplement manifest covers its changed public payloads and excludes itself and its release metadata. The exact publication commit and readback are recorded in the session receipt.
+
+## November 29 reader edition
+
+The [public introduction](../README.md) now opens with Blake’s own description and a story example. The [executable camera example](../development/relational_reference_v01/two-views.md) follows two possible depths through a change of viewer and gives the error allowances under which one, both or neither candidate fits. It uses standard projection and synthetic readings. Independent replication and testing with real images remain open.
+
+| Internal check | Result |
+| --- | --- |
+| Existing reference suite, Python 3.12.14 | All 34 tests passed. |
+| New executable example | All 13 interactive Python steps ran. Six steps compare displayed results, including the ambiguous and incompatible readings. |
+| Numerical guard in the camera code | Forward depths immediately below and at $10^{-12}$ were rejected. The next representable value above the threshold was accepted. The mathematical note now describes this implementation detail. |
+| Quantum comparison table | The product, GHZ and W rows used literal vertical bars that split cells in Markdown. The ket notation now keeps each expression in the state column. |
+
+The [reader-edition SHA-256 manifest](releases/2026-11-29-reader/SHA256SUMS) covers the five new or edited documents, including this index. Check it from the repository root at the commit that introduced it.
 

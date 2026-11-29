@@ -99,6 +99,8 @@ For $c=0$, $R=I$, $X=(2,4,10)$ and $(f_x,f_y,c_x,c_y)=(800,600,320,240)$, the pr
 
 With $c=0$ and the same calibration and rotation, $(2,4,10)$ and $(4,8,20)$ both project to $(480,480)$. Thus a defined triad and one image point do not uniquely recover physical depth, a hidden surface or a unique object identity.
 
+**November 29 reader’s note.** The ideal formula above uses $q_z>0$. The published Python example also rejects $q_z\leq 10^{-12}$ in scene units as a numerical guard. The worked depths are 10 and 20. For the result of moving the viewer and allowing measurement error, see the [executable two-view example](../development/relational_reference_v01/two-views.md).
+
 ## 5. Geometric example: CNC context
 
 For an offline positioning calculation, assign the current tool reference $p_v$ to Viewer and the target $p_o$ in work coordinates to Viewed. View-site specifies work rotation $Q_s$, work origin $b_s$ and unit conversion $\alpha_s>0$ into millimetres. Then
