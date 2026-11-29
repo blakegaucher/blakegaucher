@@ -1,0 +1,29 @@
+# JuliaFrame — public research register v0.1
+
+Author of research propositions: Blake Gaucher (Ancient Immortal Art).
+Prepared with ChatGPT assistance, 2026-11-29. This is a retrospective summary and prospective research register, not a peer-reviewed paper or certified historical timestamp.
+
+## Research propositions and methods
+- Curl Theory / perfect perspective: Viewer, Viewed and View-site form a relational description of observation. Historical lead: August 17, 2025; original export authentication pending.
+- Three-Curl framework: investigate three-component relationships and whether joint representations improve predictions. Historical lead: September 2025; not a demonstration of quantum entanglement.
+- Home perspective: establish a reproducible reference orientation, scale and viewing geometry.
+- Observer-independent occurrence: ordinary physical processes can occur without conscious recognition; recording and interpretation can be separated. A camera is still a physical measurement interaction. Discussed November 27, 2026.
+- Recursive triads: investigate whether each component can be subdivided into three useful relationships; do not assume 9, 27 or 81 checks are necessary. Discussed November 27, 2026.
+- Cup-in-Hand anchor: use a stable reference geometry to compare perspective, rotation, scale and continuity.
+- Woven Matrix / interval logic: investigate structured relationships and competing pathways for recognition and prediction.
+- DGAP-3D Matrix Lock: predict concealed grain or vein continuity from visible evidence, freeze predictions before reveal and compare against baselines.
+- Otter's Light Box: proposed optical geometry and reflection-based validation instrument; engineering acceptance pending.
+- Eagle–Cup-in-Hand recursive composition: owner proposes smaller formations may compose larger formations across scales. Frequency-driven formation and universal applicability are untested physical hypotheses, not established laws.
+
+## Prospective tests
+1. Compare reference-aligned recognition with randomized orientation and matched controls on held-out images.
+2. Compare recursive triadic representations with equally informative non-triadic controls, keeping all fundamental observation roles present.
+3. Freeze concealed-geometry predictions before reveal; score spatial error against simple extrapolation and alternative models.
+4. Test curvature and cross-scale similarities against matched null models and independently selected samples.
+5. For frequency-driven formation, specify material, boundary conditions, excitation and predicted geometry before controlled experiments.
+
+## Provenance and verification
+Historical dates above are leads from conversation summaries, not independently authenticated exports. ChatGPT assisted in organizing these claims and proposing tests; it does not certify authorship, priority or physical validity. No experimental scores are asserted here without original evidence. GitHub publication records this version, not the earlier conception dates. Preserve original exports privately, hash approved evidence, and append corrections and dated results without silently replacing earlier claims. Do not expose sealed holdout answers, private records, credentials or unpublished implementation details.
+
+## Collaboration
+Independent replication, optical engineering, computer vision, funded research collaborations and paid technical development inquiries are welcome through the author's GitHub profile or Ancient Immortal Art. This register does not grant a license to private source materials.
