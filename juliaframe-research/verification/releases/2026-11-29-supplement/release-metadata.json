@@ -1,0 +1,111 @@
+{
+  "schema": "juliaframe.supplement.v1",
+  "release_id": "JF-2026-11-29-02",
+  "prepared_at_utc": "2026-11-29T08:36:06.281513+00:00",
+  "research_author": "Blake Gaucher",
+  "affiliation": "Ancient Immortal Art | JuliaFrame",
+  "baseline_commit": "a385d4d1fa6fa126d77496103a0cd6dfa2563f1a",
+  "new_mathematics_exposition_date": "2026-11-29",
+  "historical_equations_recovered": false,
+  "independent_scientific_validation": false,
+  "reference_suite_tests": 34,
+  "reference_suite_passed": 34,
+  "existing_lightbox_geometry_groups_passed": 6,
+  "paper_new_monotones_reproduced": false,
+  "primary_paper": "https://arxiv.org/html/2611.27660v1",
+  "scope": "Dated operational formalization, credited comparison and standard public mathematical examples. No protected anchors or source images.",
+  "ai_assistance": "ChatGPT/Codex drafted new exposition, example code, tests and comparative analysis around Blake Gaucher's framework and clarifications.",
+  "files": [
+    {
+      "path": "juliaframe-research/README.md",
+      "bytes": 5511,
+      "sha256": "2715395e6fdc22781e045bbab9b1980167ccf7d095f39e37793e146b92962757"
+    },
+    {
+      "path": "juliaframe-research/development/README.md",
+      "bytes": 1335,
+      "sha256": "c1967e467ec8ffa4c5c61ecae2ab5405a6410519a3c9e6831e9947a19572f0e2"
+    },
+    {
+      "path": "juliaframe-research/development/relational_reference_v01/README.md",
+      "bytes": 2391,
+      "sha256": "ab965eeecff1a30f27fbf15015e01122fb22814af75a88ba7733fd8e0add4821"
+    },
+    {
+      "path": "juliaframe-research/development/relational_reference_v01/quantum_contrast.py",
+      "bytes": 1916,
+      "sha256": "e7e5a1281af6c6d757e21b1bebe0915f6027f48bb7d6f8033221b88d4f1d6b32"
+    },
+    {
+      "path": "juliaframe-research/development/relational_reference_v01/reference.py",
+      "bytes": 3178,
+      "sha256": "a3698cf40c25261ee536b7d27fa230937911f1fee149e0d5795ef951e92b3aab"
+    },
+    {
+      "path": "juliaframe-research/development/relational_reference_v01/test_reference.py",
+      "bytes": 8863,
+      "sha256": "ebe648d18f70f3962313055a3608c59fb509b0ff279e888fa74d53c01fbb4691"
+    },
+    {
+      "path": "juliaframe-research/theories/2026-11-29-owner-clarification-supplement.md",
+      "bytes": 2236,
+      "sha256": "73a2458ba6dde4bbd3757762a31d2df8761501a1b18c6a7a5e8690cfd8fe642b"
+    },
+    {
+      "path": "juliaframe-research/theories/2026-11-29-relational-mathematics-v0.1.md",
+      "bytes": 10038,
+      "sha256": "3c112fa51879046050974c6fef39b914ac031f20006081320795aa632a768cbc"
+    },
+    {
+      "path": "juliaframe-research/theories/README.md",
+      "bytes": 1735,
+      "sha256": "209e70ffa40c5afea5a0a2050526f8f015d3aa2eb2c2bf08fc19c3c9e7306f92"
+    },
+    {
+      "path": "juliaframe-research/verification/2026-11-29-correction-supplement.md",
+      "bytes": 1665,
+      "sha256": "b24338514b1dc5ed7ea0affb01d99d1e6367e5adb052b1fa82d26dc668ea5dd3"
+    },
+    {
+      "path": "juliaframe-research/verification/2026-11-29-external-comparison.md",
+      "bytes": 4782,
+      "sha256": "4029775053dcbdaefe59a7dbb8608bf4de56e7308309a51b9f68af29e0ed876e"
+    },
+    {
+      "path": "juliaframe-research/verification/2026-11-29-publication-reanalysis.md",
+      "bytes": 4420,
+      "sha256": "e2b8adaf1c844ca5bc4be14c67cbf9bb38873af27bcef6f11e5b47693b501935"
+    },
+    {
+      "path": "juliaframe-research/verification/2026-11-29-quantum-comparison-supplement.md",
+      "bytes": 7419,
+      "sha256": "43e034af86b97c179e64b40f58533b31b6c33b0ab30c808f3db98112f85308f3"
+    },
+    {
+      "path": "juliaframe-research/verification/README.md",
+      "bytes": 3279,
+      "sha256": "a9574603d694ca9a9e364c6f2c4d666f48be5dcd4a64e90264b0400443ec9991"
+    },
+    {
+      "path": "juliaframe-research/verification/releases/2026-11-29-supplement/lightbox-tests.txt",
+      "bytes": 524,
+      "sha256": "088d42ffa4f3882abd2ba3381fe9f319fc6dccd5fafdeb4c38e89328f5092e03"
+    },
+    {
+      "path": "juliaframe-research/verification/releases/2026-11-29-supplement/reference-tests.txt",
+      "bytes": 4454,
+      "sha256": "435ea9a191bfac670387344c2dea3f95423448b382955babb4c1582d945d1787"
+    },
+    {
+      "path": "juliaframe-research/verification/releases/2026-11-29-supplement/test-results.json",
+      "bytes": 1168,
+      "sha256": "f9bb3038b86c121a9582ff014b6d7058f7a303460b58e88d3b93d0788fbecbd5"
+    }
+  ],
+  "manifest_sha256": "f341f9ffe4236eb938dff1cdc61403b9dafd3f6861eac2985e4319ca4fd4357a",
+  "manifest_excludes": [
+    "SHA256SUMS",
+    "release-metadata.json"
+  ],
+  "publication_event": "The containing GitHub commit, confirmed by subsequent exact-content readback. Prepared time is not the publication timestamp."
+}

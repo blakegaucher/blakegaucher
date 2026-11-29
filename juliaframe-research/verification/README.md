@@ -26,3 +26,17 @@ The manifest covers the public release payload and the appended research README.
 
 Blake Gaucher welcomes written proposals for independent replication, computer-vision and optical-method review, research partnerships, sponsored experiments, and paid technical or creative research. Please open an issue in [this public repository](https://github.com/blakegaucher/blakegaucher/issues) with the research question, deliverable, resources and proposed terms. No partnership, funding, or endorsement is implied. Private assets and implementations require a separately agreed disclosure scope.
 
+
+## Supplement and historical checksum scope
+
+Read the [publication review](2026-11-29-publication-reanalysis.md), [quantum comparison side note](2026-11-29-quantum-comparison-supplement.md) and [supplemental correction log](2026-11-29-correction-supplement.md). The primary preprint has now been identified and read; the earlier comparison remains a dated account of the first session.
+
+The earlier checksum command above applies to commit **a385d4d1fa6fa126d77496103a0cd6dfa2563f1a**. Append-only index updates change current file hashes, so check a historical manifest in a checkout of its matching publication commit. No old manifest was rewritten. For the new supplement at its publication commit, run:
+
+```sh
+sha256sum -c juliaframe-research/verification/releases/2026-11-29-supplement/SHA256SUMS
+python3 -m unittest discover -s juliaframe-research/development/relational_reference_v01 -p test_reference.py -v
+```
+
+The supplement manifest covers its changed public payloads and excludes itself and its release metadata. The exact publication commit and readback are recorded in the session receipt.
+

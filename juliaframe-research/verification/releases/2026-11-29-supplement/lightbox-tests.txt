@@ -1,0 +1,7 @@
+PASS vertical mirror, active side, original and reflection views
+PASS rotation 360 equivalence, involution at every 0.1 degrees, aperture seam ownership
+PASS anisotropic source dimensions retain equal scale per original pixel
+PASS placement, inverse roundtrip, pivot recenter and gesture-contact invariants
+PASS visible landmark projection, transparent out-of-source and reflected out-of-aperture points
+PASS coverage with angle, off-center source, projected and unfillable regions
+6 passed geometry groups (single mirror).

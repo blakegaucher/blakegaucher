@@ -16,3 +16,8 @@ Start with the [dated contribution register](2026-11-29-contribution-register.md
 
 Blake Gaucher welcomes written proposals for independent replication, computer-vision and optical-method review, research partnerships, sponsored experiments, and paid technical or creative research. Please open an issue in [this public repository](https://github.com/blakegaucher/blakegaucher/issues) with the research question, deliverable, resources and proposed terms. No partnership, funding, or endorsement is implied. Private assets and implementations require a separately agreed disclosure scope.
 
+
+## Operational mathematics v0.1
+
+The [new mathematical note](2026-11-29-relational-mathematics-v0.1.md) gives a three-role schema, unresolved candidate sets, standard perspective geometry and an offline CNC example. [Selected owner clarifications](2026-11-29-owner-clarification-supplement.md) remain separate from AI-assisted notation. All new equations are dated November 29, 2026; original conception leads retain their earlier limits.
+

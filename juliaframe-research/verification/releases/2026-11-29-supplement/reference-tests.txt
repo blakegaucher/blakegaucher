@@ -1,0 +1,39 @@
+test_common_origin_shift_leaves_displacement_unchanged (test_reference.CNCTests.test_common_origin_shift_leaves_displacement_unchanged) ... ok
+test_inches_and_millimetres_agree_when_declared (test_reference.CNCTests.test_inches_and_millimetres_agree_when_declared) ... ok
+test_invalid_units_and_stretch_rejected (test_reference.CNCTests.test_invalid_units_and_stretch_rejected) ... ok
+test_rotated_machine_frame_covaries_displacement (test_reference.CNCTests.test_rotated_machine_frame_covaries_displacement) ... ok
+test_unit_mismatch_is_measurable_counterexample (test_reference.CNCTests.test_unit_mismatch_is_measurable_counterexample) ... ok
+test_work_offset_rotation_and_tool_fixture (test_reference.CNCTests.test_work_offset_rotation_and_tool_fixture) ... ok
+test_common_world_reexpression_preserves_pixels (test_reference.ProjectionTests.test_common_world_reexpression_preserves_pixels) ... ok
+test_invalid_calibration_and_local_stretch_are_rejected (test_reference.ProjectionTests.test_invalid_calibration_and_local_stretch_are_rejected) ... ok
+test_known_analytic_projection (test_reference.ProjectionTests.test_known_analytic_projection) ... ok
+test_no_forward_point_is_rejected (test_reference.ProjectionTests.test_no_forward_point_is_rejected) ... ok
+test_ray_depth_ambiguity_is_a_counterexample (test_reference.ProjectionTests.test_ray_depth_ambiguity_is_a_counterexample) ... ok
+test_site_change_changes_output (test_reference.ProjectionTests.test_site_change_changes_output) ... ok
+test_translated_and_rotated_camera_fixture (test_reference.ProjectionTests.test_translated_and_rotated_camera_fixture) ... ok
+test_uniform_display_resize (test_reference.ProjectionTests.test_uniform_display_resize) ... ok
+test_viewed_change_changes_output (test_reference.ProjectionTests.test_viewed_change_changes_output) ... ok
+test_viewer_change_changes_output (test_reference.ProjectionTests.test_viewer_change_changes_output) ... ok
+test_bell_pair_with_separable_third_party_is_zero (test_reference.QuantumContrastTests.test_bell_pair_with_separable_third_party_is_zero) ... ok
+test_ghz_has_maximal_example_diagnostic (test_reference.QuantumContrastTests.test_ghz_has_maximal_example_diagnostic) ... ok
+test_global_phase_invariance (test_reference.QuantumContrastTests.test_global_phase_invariance) ... ok
+test_invalid_norm_and_zero_vector_rejected (test_reference.QuantumContrastTests.test_invalid_norm_and_zero_vector_rejected) ... ok
+test_local_hadamard_invariance (test_reference.QuantumContrastTests.test_local_hadamard_invariance) ... ok
+test_mixed_density_matrix_is_outside_domain (test_reference.QuantumContrastTests.test_mixed_density_matrix_is_outside_domain) ... ok
+test_nonfinite_amplitude_rejected (test_reference.QuantumContrastTests.test_nonfinite_amplitude_rejected) ... ok
+test_three_factor_product_has_zero_diagnostic (test_reference.QuantumContrastTests.test_three_factor_product_has_zero_diagnostic) ... ok
+test_w_differs_from_ghz_and_is_positive (test_reference.QuantumContrastTests.test_w_differs_from_ghz_and_is_positive) ... ok
+test_constant_task_is_counterexample_to_universal_minimality (test_reference.UnknownAndBoundaryTests.test_constant_task_is_counterexample_to_universal_minimality) ... ok
+test_constraint_order_agrees (test_reference.UnknownAndBoundaryTests.test_constraint_order_agrees) ... ok
+test_inconsistent_constraints_stay_empty (test_reference.UnknownAndBoundaryTests.test_inconsistent_constraints_stay_empty) ... ok
+test_missing_site_is_ambiguous_for_declared_task (test_reference.UnknownAndBoundaryTests.test_missing_site_is_ambiguous_for_declared_task) ... ok
+test_missing_viewed_is_ambiguous_for_declared_task (test_reference.UnknownAndBoundaryTests.test_missing_viewed_is_ambiguous_for_declared_task) ... ok
+test_missing_viewer_is_ambiguous_for_declared_task (test_reference.UnknownAndBoundaryTests.test_missing_viewer_is_ambiguous_for_declared_task) ... ok
+test_resolving_viewed_reduces_candidates (test_reference.UnknownAndBoundaryTests.test_resolving_viewed_reduces_candidates) ... ok
+test_three_role_names_alone_do_not_determine_application (test_reference.UnknownAndBoundaryTests.test_three_role_names_alone_do_not_determine_application) ... ok
+test_unknown_assignment_does_not_modify_existing_tuple (test_reference.UnknownAndBoundaryTests.test_unknown_assignment_does_not_modify_existing_tuple) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.007s
+
+OK

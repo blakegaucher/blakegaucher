@@ -33,3 +33,8 @@ A separate private opportunity assessment distinguishes potential arts support, 
 
 Blake Gaucher welcomes written proposals for independent replication, computer-vision and optical-method review, research partnerships, sponsored experiments, and paid technical or creative research. Please open an issue in [this public repository](https://github.com/blakegaucher/blakegaucher/issues) with the research question, deliverable, resources and proposed terms. No partnership, funding, or endorsement is implied. Private assets and implementations require a separately agreed disclosure scope.
 
+
+## Subsequent source recovery — JF-2026-11-29-02
+
+The previously unresolved news reference now identifies **arXiv:2611.27660v1** by Carrozza, Chevrier and Lionni. The primary text has been read. See the [dated comparison side note](2026-11-29-quantum-comparison-supplement.md) for attribution, mathematical scope and publication chronology. The original session's “not identified” statement above is retained as its historical retrieval state.
+

@@ -1,0 +1,35 @@
+{
+  "release": "JF-2026-11-29-02",
+  "started_at_utc": "2026-11-29T08:31:06.185378+00:00",
+  "python": "3.12.14",
+  "node": "v24.22.3",
+  "reference_command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "juliaframe-research/development/relational_reference_v01",
+    "-p",
+    "test_reference.py",
+    "-v"
+  ],
+  "reference_exit_code": 0,
+  "reference_tests": 34,
+  "groups": {
+    "projection": 10,
+    "unknown_and_boundaries": 9,
+    "CNC_geometry": 6,
+    "standard_quantum_contrast": 9
+  },
+  "reference_data": "Constructed numeric/symbolic fixtures; no research image, physical specimen, human-rating or hardware input.",
+  "lightbox_existing_suite_exit_code": 0,
+  "lightbox_groups": 6,
+  "lightbox_code_sha256": "5433e1beab7f662dd3827c067ad4315d48351690dab85b3dae6048b5a065f815",
+  "lightbox_test_sha256": "87a5febb446a457a30d13cd984dd92fe79dab914d8c6952bd68cb989644f28ad",
+  "historical_publication_manifest_payloads_checked": 13,
+  "historical_publication_commit": "a385d4d1fa6fa126d77496103a0cd6dfa2563f1a",
+  "independent_external_reviewer": false,
+  "physical_validation": false,
+  "paper_new_monotones_implemented": false
+}

@@ -38,3 +38,15 @@ The source-linked release **JF-2026-11-29-01** adds the three primary archive se
 
 The original v0.1 register above remains unchanged. Start with the [verification results](verification/2026-11-29-results.md). Blake Gaucher is the research author; this recovery and documentation were assisted by ChatGPT/Codex. Public release does not establish independent scientific validation or certified historical priority.
 
+
+## Mathematical supplement — 29 November 2026
+
+Release **JF-2026-11-29-02** adds:
+
+- [Three roles, one defined situation](theories/2026-11-29-relational-mathematics-v0.1.md): standalone definitions, newly dated equations and worked examples.
+- [Owner clarification](theories/2026-11-29-owner-clarification-supplement.md): simplicity, relational boundaries and initially unknown role values.
+- [Attributed quantum comparison](verification/2026-11-29-quantum-comparison-supplement.md): the recovered article and primary paper, mathematical distinctions and careful publication wording.
+- [Runnable reference examples](development/relational_reference_v01/README.md) and [publication review](verification/2026-11-29-publication-reanalysis.md): 34 synthetic tests, limiting counterexamples and a separate six-group Light Box rerun.
+
+The equations and reference code are a November 29 formalization using standard mathematics. They do not establish a new physical law, quantum equivalence or certified historical priority. Each historical checksum manifest is evaluated at its matching release commit; see [verification](verification/README.md).
+
