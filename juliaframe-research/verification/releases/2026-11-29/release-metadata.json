@@ -1,0 +1,92 @@
+{
+  "schema": "juliaframe.release.v1",
+  "release_id": "JF-2026-11-29-01",
+  "research_author": "Blake Gaucher",
+  "affiliation": "Ancient Immortal Art | JuliaFrame",
+  "prepared_at_utc": "2026-11-29T08:14:46.357365+00:00",
+  "content_date": "2026-11-29",
+  "timezone": "America/Toronto",
+  "baseline_commit": "27c423878c36629e3d18ffbf4eddc77981222193",
+  "publication_date_policy": "Actual publication is recorded by the containing GitHub commit; prepared time is not publication time. Historical source dates are separate. Readback receipt is recorded after publication in the private session record.",
+  "manifest_sha256": "180edb54f6d7a3eec8be28658af01db853c08435f6348c1699ab68d273b1dbbc",
+  "manifest_excludes": [
+    "SHA256SUMS",
+    "release-metadata.json"
+  ],
+  "files": [
+    {
+      "path": "juliaframe-research/README.md",
+      "bytes": 4366,
+      "sha256": "4cb00f87e2f59c283bb03cd36b822f37c6aa7ab52ee521198a895be5b486d1be"
+    },
+    {
+      "path": "juliaframe-research/development/2026-11-29-recovery-inventory.md",
+      "bytes": 7110,
+      "sha256": "f2b5724cd79147013fa675993888fe774b5916f74a31d94e436a60998aede039"
+    },
+    {
+      "path": "juliaframe-research/development/README.md",
+      "bytes": 996,
+      "sha256": "d4a2c624bcb0060cfe1d251b706cac58a2840f51b404d3c32025782b67809f0f"
+    },
+    {
+      "path": "juliaframe-research/theories/2026-11-29-contribution-register.md",
+      "bytes": 16406,
+      "sha256": "7cd4aafe00ab33ebecf4f3272b9a1ee4de1c73bc5581780c5e10fc080d315b43"
+    },
+    {
+      "path": "juliaframe-research/theories/2026-11-29-original-wording.md",
+      "bytes": 4265,
+      "sha256": "cb4d40067bc2e04bae2b52284359de19008358ca93e6492451f265d34a7eb870"
+    },
+    {
+      "path": "juliaframe-research/theories/README.md",
+      "bytes": 1294,
+      "sha256": "65c200580f5a9b12e9887475722a567608a44ecca7cb7d29654117372a10c111"
+    },
+    {
+      "path": "juliaframe-research/verification/2026-11-29-corrections.md",
+      "bytes": 2638,
+      "sha256": "7fbf112b1d485f81be309424852660e5cb8f3f935c18659d8d4be4eb73c2e4fb"
+    },
+    {
+      "path": "juliaframe-research/verification/2026-11-29-external-comparison.md",
+      "bytes": 4330,
+      "sha256": "b2f658651c71c52ac419aecb8b849bdb834b9700c7620d7f9df1a695427eaf0f"
+    },
+    {
+      "path": "juliaframe-research/verification/2026-11-29-prediction-audit.md",
+      "bytes": 3855,
+      "sha256": "ec2b02a9c698b93e7297af4121e48fb7e1e257af3a281c9df95fa4a1934e4b0d"
+    },
+    {
+      "path": "juliaframe-research/verification/2026-11-29-results.md",
+      "bytes": 4426,
+      "sha256": "9fe6c08f4491b25079cd3eda6d3bbf3c11e2a572135b0f3ed41143b47e88c7fc"
+    },
+    {
+      "path": "juliaframe-research/verification/2026-11-29-source-index.md",
+      "bytes": 4982,
+      "sha256": "461faec4725eb886785afd98dddc9533bd280c86513dc95e1c738c0b9ebdb0ac"
+    },
+    {
+      "path": "juliaframe-research/verification/README.md",
+      "bytes": 2173,
+      "sha256": "c4b8aa908a96dd7f9d57208ce1885f082de67438ca1da59962559a5796fcf27d"
+    },
+    {
+      "path": "juliaframe-research/verification/releases/2026-11-29/session-checks.json",
+      "bytes": 2486,
+      "sha256": "eb743f3d9f2ed83c85ff7d3e952bed1dfea5f06f09502442e42b4f6f65351023"
+    }
+  ],
+  "new_software_or_data_license_selected": false,
+  "withheld": [
+    "private source images and original account exports",
+    "detailed anchor atlas",
+    "sealed reveal answers",
+    "potentially protectable implementation details",
+    "private security architecture"
+  ],
+  "ai_assistance": "ChatGPT/Codex assisted retrieval, synthesis, controls, software checking and documentation. Blake is credited as research author; AI-generated operational descriptions are labelled."
+}

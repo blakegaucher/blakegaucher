@@ -1,0 +1,52 @@
+{
+  "schema": "juliaframe.session-checks.v1",
+  "release_id": "JF-2026-11-29-01",
+  "research_author": "Blake Gaucher",
+  "content_date": "2026-11-29",
+  "user_timezone": "America/Toronto",
+  "independent_scientific_replication": false,
+  "geometry_rerun": {
+    "verification_utc": "2026-11-29T08:10:33.758270+00:00",
+    "environment": {
+      "node": "v24.22.3",
+      "os": "Linux"
+    },
+    "command": "node otter_v2/tests/optics_math.cjs",
+    "exit_code": 0,
+    "stdout": "PASS vertical mirror, active side, original and reflection views\nPASS rotation 360 equivalence, involution at every 0.1 degrees, aperture seam ownership\nPASS anisotropic source dimensions retain equal scale per original pixel\nPASS placement, inverse roundtrip, pivot recenter and gesture-contact invariants\nPASS visible landmark projection, transparent out-of-source and reflected out-of-aperture points\nPASS coverage with angle, off-center source, projected and unfillable regions\n6 passed geometry groups (single mirror).\n",
+    "stderr": "",
+    "suite_sha256": "87a5febb446a457a30d13cd984dd92fe79dab914d8c6952bd68cb989644f28ad",
+    "implementation_sha256": "5433e1beab7f662dd3827c067ad4315d48351690dab85b3dae6048b5a065f815",
+    "scope": "Existing six synthetic single-mirror geometry groups. No physical specimen, human-recognition or iPhone Safari test. Same assistant and development materials; not independent scientific reproduction."
+  },
+  "checkpoint": {
+    "archive_members": 46,
+    "zip_crc_error": null,
+    "historical_manifest_entries": 325,
+    "present_payload_sha256_matches": 44,
+    "absent_payloads": 281,
+    "present_payload_mismatches": 0,
+    "standalone_equals_archive": true
+  },
+  "historical_receipt_checks": {
+    "suite_total_arithmetic": 219,
+    "current_regression_rerun": false,
+    "extra_scenarios": 14,
+    "scenarios_overlap_regression": true,
+    "matching_selected_log_hashes": 2
+  },
+  "blocked": [
+    {
+      "check": "incremental trace agent self-test",
+      "reason": "cv2/OpenCV unavailable; test body not entered"
+    },
+    {
+      "check": "Light Box pixel oracle",
+      "reason": "Chromium executable unavailable; browser did not launch"
+    }
+  ],
+  "physical_iPhone_tested": false,
+  "physical_hidden_face_tested": false,
+  "third_party_timestamp_obtained": false,
+  "disclosure": "This is a redacted result summary. Exact implementation and fixtures remain private. No external reproduction can be completed from this release alone."
+}

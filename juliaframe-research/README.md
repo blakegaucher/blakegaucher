@@ -27,3 +27,14 @@ Historical dates above are leads from conversation summaries, not independently 
 
 ## Collaboration
 Independent replication, optical engineering, computer vision, funded research collaborations and paid technical development inquiries are welcome through the author's GitHub profile or Ancient Immortal Art. This register does not grant a license to private source materials.
+
+## Dated release — 29 November 2026
+
+The source-linked release **JF-2026-11-29-01** adds the three primary archive sections:
+
+- [Theories](theories/README.md): original wording, historical limits and contribution register.
+- [Development](development/README.md): recovered artifacts, work completed earlier and open dependencies.
+- [Verification](verification/README.md): executed checks, negative results, prediction audit, sources and corrections.
+
+The original v0.1 register above remains unchanged. Start with the [verification results](verification/2026-11-29-results.md). Blake Gaucher is the research author; this recovery and documentation were assisted by ChatGPT/Codex. Public release does not establish independent scientific validation or certified historical priority.
+
