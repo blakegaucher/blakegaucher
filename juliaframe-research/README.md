@@ -66,3 +66,13 @@ Release **JF-2026-11-29-02** adds:
 
 The equations and reference code are a November 29 formalization using standard mathematics. They do not establish a new physical law, quantum equivalence or certified historical priority. Each historical checksum manifest is evaluated at its matching release commit; see [verification](verification/README.md).
 
+## Natural observation and calibrated reconstruction — 8 December 2026
+
+Release **JF-2026-12-08-01** records Blake Gaucher's owner-approved research clarification:
+
+- [Natural Observation–Calibrated Reconstruction Protocol and In–Eight–Out clarification](theories/2026-12-08-light-shadow-and-temporal-clarification.md): discover, calibrate, deconstruct, reconstruct, then predict and reproduce; separate Julia Recognition from the proposed Light & Shadow Intelligence module.
+- [Runnable December 8 reference checks](development/2026-12-08-reference-checks.py): 12/12 local synthetic checks passed and reproduced the saved output; these are standard mathematical fixtures, not independent scientific validation.
+- Project 101 Learn: prospective forecast protocol and a qualified, spoiler-free Planet Nine comparison.
+
+The upward-facing U coupling and possible valves are part of Blake's proposed temporal architecture, not an established physical mechanism. The natural shadow protocol is a research proposal; no new physical experiment or deployed recognition module is claimed. Prior release records, negative controls and protected anchors remain unchanged.
+
