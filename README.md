@@ -56,6 +56,12 @@ This work remains separate from the AI Activity Receipt: solver benchmark result
 
 ---
 
+### JuliaFrame | public research notes
+
+Viewer, Viewed, and View-site describe three roles in an observation or task. The public archive includes a task-relative mathematical model, executable examples, and negative results. The projection examples use standard camera geometry; an advantage on independent natural-image or hidden-geometry tasks has not been established.
+
+[Read the JuliaFrame research archive](./juliaframe-research/README.md) · [Run the two-view example](./juliaframe-research/development/relational_reference_v01/two-views.md)
+
 ### 🌌 Julia Dream Nexus
 
 A private experimental human–AI research and creative-systems environment exploring continuity, structured evidence, recognition, provenance, testing, and long-running human–AI collaboration.
