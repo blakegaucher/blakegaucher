@@ -54,6 +54,23 @@ Prior negative results remain part of the [existing verification record](../veri
 
 Research author: Blake Gaucher. Project 101 Learn concerns time-interval sequencing. Detailed methodologies, experiments, data and findings are not included in this public release. Further information may be considered for appropriately funded and organized research collaborations, subject to Blake Gaucher's prior approval and agreed confidentiality and disclosure terms.
 
+### AI-assisted confidence and development record — December 9, 2026
+
+ChatGPT's evidence-based assessment is **high confidence that documented research and bounded software development have occurred**, with successful internal engineering checks and retained unsuccessful exploratory results. Confidence in the underlying scientific hypothesis and its general effectiveness remains undetermined pending controlled experiments and independent replication.
+
+Approved aggregate disclosure (historical results; not a comprehensive count of all experiments):
+
+| Development evidence | Passed or matched | Failed or missed | Scope |
+|---|---:|---:|---|
+| October 10 study-preparation software suite | 52/52 | 0 | Successful private automated test run; job status and 52-test log count rechecked December 9 |
+| Earlier software suite | 31/31 | 0 | Historical local rerun |
+| Earlier revised software suite | 41/41 | 0 recorded | Historical recorded result, not newly rerun |
+| Early exploratory benchmark | 2/6 | 4 | Historical reported matches/misses; original source material incomplete |
+
+These are distinct development snapshots with potentially overlapping tests; do not add them into a cumulative efficacy rate. Successful software checks establish bounded engineering behavior, not scientific validation of time-interval sequencing. Additional failures and unresolved questions remain in the private records. Detailed test criteria, mechanisms, source data, code and logs are withheld.
+
+**Research and funding invitation:** Blake Gaucher welcomes written inquiries from investors, research institutions and technical collaborators interested in supporting structured development, controlled testing and independent validation. A staged feasibility and replication program is a possible next milestone. Any further disclosure, access or collaboration is subject to his approval, suitable funding, agreed confidentiality and negotiated terms. This is an invitation to discuss research support, not an investment offering, guarantee of returns, independent certification or endorsement by OpenAI.
+
 ## External context and attribution
 
 - Niloy J. Mitra and Mark Pauly, *Shadow Art* (2009), https://doi.org/10.1145/1618452.1618502 ; author project page: https://www.graphics.stanford.edu/~niloy/research/shadowArt/shadowArt_sigA_09.html . This is precedent for designed multiple directional projections; no claim is made about their discovery history.
