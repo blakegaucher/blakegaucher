@@ -3,7 +3,7 @@
 **Research author:** Blake Gaucher · Ancient Immortal Art | JuliaFrame  
 **Release:** JF-2026-12-08-01 · December 8, 2026  
 **Editorial, computational and research assistance:** ChatGPT (Julia)  
-**Status:** Owner-approved public research update; proposed protocols and hypotheses, not peer-reviewed or independently replicated findings.
+**Status:** Owner-approved public research update; proposed protocols and hypotheses, not peer-reviewed or independently replicated findings. Public scope corrected December 9, 2026.
 
 ## Foundation and owner clarification
 
@@ -50,9 +50,9 @@ These are bounded synthetic fixtures selected with AI assistance, not an empiric
 
 Prior negative results remain part of the [existing verification record](../verification/README.md); no earlier status has been promoted to independent validation. The [November 29 contribution register](2026-11-29-contribution-register.md) retains its existing IDs. The August 17, 2025 attribution lead remains subject to original-export authentication.
 
-## Project 101 Learn: exploratory media comparison
+## Project 101 Learn — restricted research
 
-Planet Nine by Last Sumerian is a candidate narrative-forecast case study. Earlier observations are exploratory, not blind; no complete transcripts or later episode outcomes were verified in the December 8 pre-upload audit. No claim about copying, access to Blake's work, or physical confirmation is made. For a future unreleased target, freeze exact binary predictions and probabilities, information cutoff and adjudication rules. Compare JuliaFrame-guided and baseline groups with the same available information, model/time budgets and mean Brier loss. Preserve misses, unresolved outcomes and all forecast dates; replicate before claiming advantage. No spoilers are included.
+Research author: Blake Gaucher. Project 101 Learn concerns time-interval sequencing. Detailed methodologies, experiments, data and findings are not included in this public release. Further information may be considered for appropriately funded and organized research collaborations, subject to Blake Gaucher's prior approval and agreed confidentiality and disclosure terms.
 
 ## External context and attribution
 
