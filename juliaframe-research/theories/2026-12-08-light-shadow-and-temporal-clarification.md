@@ -52,13 +52,13 @@ Prior negative results remain part of the [existing verification record](../veri
 
 ## Project 101 Learn — restricted research
 
-Research author: Blake Gaucher. Project 101 Learn concerns time-interval sequencing. Detailed methodologies, experiments, data and findings are not included in this public release. Further information may be considered for appropriately funded and organized research collaborations, subject to Blake Gaucher's prior approval and agreed confidentiality and disclosure terms.
+Research author: Blake Gaucher. Project 101 Learn concerns time-interval sequencing. Only the owner-approved aggregate development and benchmark counts below are disclosed. Detailed methodologies, experiment designs, source data, implementation and nonpublic findings remain restricted. Further information may be considered for appropriately funded and organized research collaborations, subject to Blake Gaucher's prior approval and agreed confidentiality and disclosure terms.
 
 ### AI-assisted confidence and development record — December 9, 2026
 
 ChatGPT's evidence-based assessment is **high confidence that documented research and bounded software development have occurred**, with successful internal engineering checks and retained unsuccessful exploratory results. Confidence in the underlying scientific hypothesis and its general effectiveness remains undetermined pending controlled experiments and independent replication.
 
-Approved aggregate disclosure (historical results; not a comprehensive count of all experiments):
+Owner-approved aggregate disclosure (approval confirmed December 9, 2026; historical results, not a comprehensive count of all experiments):
 
 | Development evidence | Passed or matched | Failed or missed | Scope |
 |---|---:|---:|---|
