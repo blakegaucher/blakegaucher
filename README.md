@@ -1,14 +1,13 @@
-# Blake Gaucher
+# Blake Gaucher | AI provenance & creative technology
 
-### Human-centered AI • AI provenance • Experimental research • Creative technology
+**Ancient Immortal Art** is my independent research and creative practice.
 
-I'm an independent researcher and creator developing **Ancient Immortal Art**, an early-stage initiative exploring how AI systems can become more transparent, accountable, inspectable, and meaningfully human-centered.
+- **[AI Activity Receipt](https://github.com/blakegaucher/ai-activity-receipt)** — I built a technical prototype that turns an AI agent’s activity log into a receipt showing what it was allowed to do, what it tried and what happened. [See a simulated attempt to send an email](https://github.com/blakegaucher/ai-activity-receipt/blob/main/examples/sample-receipt-human-readable.md).
+- **[JuliaFrame](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/README.md)** — I developed an experimental framework for comparing what observers can tell about the same subject from different viewpoints. [Try the two-view camera example](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/development/relational_reference_v01/two-views.md).
 
-My current work is split into separate evidence lanes so technical results, competition work, exploratory recognition research, and commercialization claims are not treated as interchangeable.
+**Interested in working together?** I welcome replication reports, counterexamples and proposals for funded research in AI evaluation, computer vision and creative technology. [Propose a joint test on GitHub](https://github.com/blakegaucher/blakegaucher/issues) with a question and a public example. Please leave out confidential material.
 
-**Start here:** [AI Activity Receipt](https://github.com/blakegaucher/ai-activity-receipt) · [Reproduction handoff](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/EXTERNAL-REPRODUCTION-HANDOFF.md) · [Evaluator pack](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/PROSPECTIVE-EVALUATOR-PACK.md) · [Security policy](https://github.com/blakegaucher/ai-activity-receipt/blob/main/SECURITY.md)
-
-**Development note — October 26, 2026:** My public work remains a technical prototype. Current priorities are reproducible verification, source-backed interoperability research, and bounded evaluation. Device acceptance, human-study outcomes, pricing, and customer demand each need their own evidence.
+[Reproduce the software checks](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/EXTERNAL-REPRODUCTION-HANDOFF.md) · [Evaluator pack](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/PROSPECTIVE-EVALUATOR-PACK.md) · [Security policy](https://github.com/blakegaucher/ai-activity-receipt/blob/main/SECURITY.md)
 
 ---
 
@@ -18,11 +17,7 @@ My current work is split into separate evidence lanes so technical results, comp
 
 [![Receipt validation](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/validate-receipts.yml/badge.svg)](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/validate-receipts.yml) [![CodeQL](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/codeql.yml/badge.svg)](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/codeql.yml)
 
-**Human-centered, provenance-aware records for consequential AI-agent activity.**
-
-The project asks a practical question:
-
-> When an AI system performs meaningful work, what should a person be able to verify afterward?
+> **Think of a lab notebook.** A colleague retracing an experiment needs to know which steps you actually completed. In the sample receipt, the agent tried to send an email, the system blocked it and verification of the overall result is still pending.
 
 The public repository currently includes a canonical Activity Record → Activity Receipt derivation path, schema and invariant validation, provenance / interoperability research, synthetic workflow tests, reproducibility tooling, and development-only human-evaluation instrumentation.
 
@@ -59,6 +54,8 @@ This work remains separate from the AI Activity Receipt: solver benchmark result
 ### JuliaFrame | public research notes
 
 Viewer, Viewed, and View-site describe three roles in an observation or task. The public archive includes a task-relative mathematical model, executable examples, and negative results. The projection examples use standard camera geometry; an advantage on independent natural-image or hidden-geometry tasks has not been established.
+
+> **Try parallax.** Hold your thumb up against a distant background and close one eye, then the other. Your thumb appears to shift. Bring it closer and the shift grows. In the camera example, how far must the camera move to distinguish the two possible depths with a measurement error of ±5 pixels?
 
 [Read the JuliaFrame research archive](./juliaframe-research/README.md) · [Run the two-view example](./juliaframe-research/development/relational_reference_v01/two-views.md)
 
@@ -103,11 +100,9 @@ The goal is not to present unfinished ideas as finished products, but to documen
 
 ---
 
-## 🤝 Interested In
+## How to credit this work
 
-I'm interested in connecting with people working on:
-
-`AI provenance` · `AI agents` · `human-centered AI` · `AI accountability` · `reasoning systems` · `experimental AI research` · `human-AI collaboration` · `creative technology`
+Please cite **Blake Gaucher, Ancient Immortal Art**, the project name and a link to the version you used. If you ran an example, include the commit and any changes you made.
 
 ---
 
