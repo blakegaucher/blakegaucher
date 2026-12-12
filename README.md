@@ -5,6 +5,8 @@
 - **[AI Activity Receipt](https://github.com/blakegaucher/ai-activity-receipt)** — I built a technical prototype that turns an AI agent’s activity log into a receipt showing what it was allowed to do, what it tried and what happened. [See a simulated attempt to send an email](https://github.com/blakegaucher/ai-activity-receipt/blob/main/examples/sample-receipt-human-readable.md).
 - **[JuliaFrame](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/README.md)** — I developed an experimental framework for comparing what observers can tell about the same subject from different viewpoints. [Try the two-view camera example](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/development/relational_reference_v01/two-views.md).
 
+[Dated research record](https://github.com/blakegaucher/blakegaucher/blob/7c24ab280eef956ad38956cb132fcb22af31d6e9/evidence/2026-12-11-public-checks.md) · Software checks, a missed timestamp and open hypotheses · [Hugging Face](https://huggingface.co/Ancient-immortal41)
+
 **Interested in working together?** I welcome replication reports, counterexamples and proposals for funded research in AI evaluation, computer vision and creative technology. [Propose a joint test on GitHub](https://github.com/blakegaucher/blakegaucher/issues) with a question and a public example. Please leave out confidential material.
 
 [Reproduce the software checks](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/EXTERNAL-REPRODUCTION-HANDOFF.md) · [Evaluator pack](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/PROSPECTIVE-EVALUATOR-PACK.md) · [Security policy](https://github.com/blakegaucher/ai-activity-receipt/blob/main/SECURITY.md)
