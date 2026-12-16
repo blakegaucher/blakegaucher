@@ -1,0 +1,305 @@
+{
+  "format": "ancient-immortal-art-public-claim-index",
+  "version": "1.1.0",
+  "as_of": "2026-12-16",
+  "scope": "Selected claims already published in the two verified public GitHub repositories; not a complete inventory of social posts, private work, or all project claims.",
+  "attributed_to": {
+    "name": "Blake Gaucher",
+    "studio": "Ancient Immortal Art",
+    "public_profile": "https://github.com/blakegaucher"
+  },
+  "human_readable_receipt": {
+    "url": "https://github.com/blakegaucher/blakegaucher/blob/2c8deeb5766045fcbc402a51f4995163ab747f94/evidence/2026-12-16-public-attribution-receipt.md",
+    "repository": "blakegaucher/blakegaucher",
+    "revision": "2c8deeb5766045fcbc402a51f4995163ab747f94",
+    "path": "evidence/2026-12-16-public-attribution-receipt.md"
+  },
+  "review_notes": [
+    "Compare the exact claim with the pinned source. The index is a pointer, not a substitute for evidence.",
+    "Distinguish credit, chronology, authorization and technical validity. A commit is not proof of legal ownership, first discovery, or independent validation.",
+    "Record conflicting evidence with an exact source and date; do not treat missing evidence as verified.",
+    "Raw text URLs and GitHub display URLs point to the same pinned files. A second access route is not a second source. If neither route opens, report NOT_FETCHED; do not substitute the index or a search snippet."
+  ],
+  "contact": {
+    "type": "public_research_discussion",
+    "url": "https://github.com/blakegaucher/blakegaucher/issues",
+    "note": "Public examples only. Do not include confidential records."
+  },
+  "claims": [
+    {
+      "id": "AVA-01",
+      "title": "Ava / Baseline Comfort",
+      "evidence_level": "public_creator_statement",
+      "claim": "The profile credits Blake Gaucher and documents an offline simulation and his permission to offer the Baseline Comfort module with safeguards.",
+      "does_not_establish": "No public execution evidence, full-program release, OpenAI adoption, transfer to other users, or endorsement is established.",
+      "sources": [
+        {
+          "url": "https://github.com/blakegaucher/blakegaucher/blob/01a314f92ce33895c4df8575bbccce6d99d95605/README.md",
+          "repository": "blakegaucher/blakegaucher",
+          "revision": "01a314f92ce33895c4df8575bbccce6d99d95605",
+          "path": "README.md",
+          "raw_url": "https://raw.githubusercontent.com/blakegaucher/blakegaucher/01a314f92ce33895c4df8575bbccce6d99d95605/README.md",
+          "evidence_locators": [
+            {
+              "start_line": 78,
+              "end_line": 82,
+              "what_it_locates": "Ava prototype, simulation, and permission to offer",
+              "display_url": "https://github.com/blakegaucher/blakegaucher/blob/01a314f92ce33895c4df8575bbccce6d99d95605/README.md#L78-L82"
+            }
+          ]
+        }
+      ],
+      "independent_corroboration": {
+        "status": "NOT_ESTABLISHED",
+        "scope": "Claim as indexed; review of the same owner record is not independent corroboration."
+      }
+    },
+    {
+      "id": "AIAR-01",
+      "title": "AI Activity Receipt",
+      "evidence_level": "public_synthetic_artifact_and_report",
+      "claim": "A published synthetic receipt distinguishes a blocked email attempt from completion and leaves verification pending. Record 01 reports 21/21 fixture matches with date-time checking and 20/21 without it.",
+      "does_not_establish": "Reported checks do not demonstrate production effectiveness or legal compliance.",
+      "sources": [
+        {
+          "url": "https://github.com/blakegaucher/blakegaucher/blob/7c24ab280eef956ad38956cb132fcb22af31d6e9/evidence/2026-12-11-public-checks.md",
+          "repository": "blakegaucher/blakegaucher",
+          "revision": "7c24ab280eef956ad38956cb132fcb22af31d6e9",
+          "path": "evidence/2026-12-11-public-checks.md",
+          "raw_url": "https://raw.githubusercontent.com/blakegaucher/blakegaucher/7c24ab280eef956ad38956cb132fcb22af31d6e9/evidence/2026-12-11-public-checks.md",
+          "evidence_locators": [
+            {
+              "start_line": 9,
+              "end_line": 19,
+              "what_it_locates": "Synthetic action and both fixture tallies",
+              "display_url": "https://github.com/blakegaucher/blakegaucher/blob/7c24ab280eef956ad38956cb132fcb22af31d6e9/evidence/2026-12-11-public-checks.md#L9-L19"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/blakegaucher/ai-activity-receipt/blob/59254302cac96253e6df2fd36c069306433e8e6b/examples/sample-receipt.json",
+          "repository": "blakegaucher/ai-activity-receipt",
+          "revision": "59254302cac96253e6df2fd36c069306433e8e6b",
+          "path": "examples/sample-receipt.json",
+          "raw_url": "https://raw.githubusercontent.com/blakegaucher/ai-activity-receipt/59254302cac96253e6df2fd36c069306433e8e6b/examples/sample-receipt.json",
+          "evidence_locators": [
+            {
+              "start_line": 29,
+              "end_line": 44,
+              "what_it_locates": "Blocked action and pending verification",
+              "display_url": "https://github.com/blakegaucher/ai-activity-receipt/blob/59254302cac96253e6df2fd36c069306433e8e6b/examples/sample-receipt.json#L29-L44"
+            }
+          ]
+        }
+      ],
+      "independent_corroboration": {
+        "status": "NOT_ESTABLISHED",
+        "scope": "Claim as indexed; review of the same owner record is not independent corroboration."
+      }
+    },
+    {
+      "id": "AIAR-02",
+      "title": "Prospective evaluation",
+      "evidence_level": "public_evaluation_proposal",
+      "claim": "The evaluator pack describes a bounded evaluation of whether a reviewer can reconstruct actions and authority from records; an initial conversation requires no client files.",
+      "does_not_establish": "No validated demand, realized productivity gain, or production assurance is claimed.",
+      "sources": [
+        {
+          "url": "https://github.com/blakegaucher/ai-activity-receipt/blob/59254302cac96253e6df2fd36c069306433e8e6b/docs/PROSPECTIVE-EVALUATOR-PACK.md",
+          "repository": "blakegaucher/ai-activity-receipt",
+          "revision": "59254302cac96253e6df2fd36c069306433e8e6b",
+          "path": "docs/PROSPECTIVE-EVALUATOR-PACK.md",
+          "raw_url": "https://raw.githubusercontent.com/blakegaucher/ai-activity-receipt/59254302cac96253e6df2fd36c069306433e8e6b/docs/PROSPECTIVE-EVALUATOR-PACK.md",
+          "evidence_locators": [
+            {
+              "start_line": 1,
+              "end_line": 13,
+              "what_it_locates": "Proposal status and purpose",
+              "display_url": "https://github.com/blakegaucher/ai-activity-receipt/blob/59254302cac96253e6df2fd36c069306433e8e6b/docs/PROSPECTIVE-EVALUATOR-PACK.md#L1-L13"
+            },
+            {
+              "start_line": 28,
+              "end_line": 30,
+              "what_it_locates": "No client files needed for initial conversation",
+              "display_url": "https://github.com/blakegaucher/ai-activity-receipt/blob/59254302cac96253e6df2fd36c069306433e8e6b/docs/PROSPECTIVE-EVALUATOR-PACK.md#L28-L30"
+            }
+          ]
+        }
+      ],
+      "independent_corroboration": {
+        "status": "NOT_ESTABLISHED",
+        "scope": "Claim as indexed; review of the same owner record is not independent corroboration."
+      }
+    },
+    {
+      "id": "JF-01",
+      "title": "Viewer–Viewed–View-site",
+      "evidence_level": "public_attribution_and_worked_example",
+      "claim": "The clarification credits Blake Gaucher with the framing; a two-view example demonstrates separation of two candidate depths under declared assumptions using standard camera geometry.",
+      "does_not_establish": "No claim to invent camera geometry or demonstrate performance on unseen natural images.",
+      "sources": [
+        {
+          "url": "https://github.com/blakegaucher/blakegaucher/blob/40f8a2ba4d01cbc2c7a6853f6fd8351bac2cb0b4/juliaframe-research/theories/2026-11-29-owner-clarification-supplement.md",
+          "repository": "blakegaucher/blakegaucher",
+          "revision": "40f8a2ba4d01cbc2c7a6853f6fd8351bac2cb0b4",
+          "path": "juliaframe-research/theories/2026-11-29-owner-clarification-supplement.md",
+          "raw_url": "https://raw.githubusercontent.com/blakegaucher/blakegaucher/40f8a2ba4d01cbc2c7a6853f6fd8351bac2cb0b4/juliaframe-research/theories/2026-11-29-owner-clarification-supplement.md",
+          "evidence_locators": [
+            {
+              "start_line": 1,
+              "end_line": 16,
+              "what_it_locates": "Credit and owner clarification",
+              "display_url": "https://github.com/blakegaucher/blakegaucher/blob/40f8a2ba4d01cbc2c7a6853f6fd8351bac2cb0b4/juliaframe-research/theories/2026-11-29-owner-clarification-supplement.md#L1-L16"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/blakegaucher/blakegaucher/blob/40f8a2ba4d01cbc2c7a6853f6fd8351bac2cb0b4/juliaframe-research/development/relational_reference_v01/two-views.md",
+          "repository": "blakegaucher/blakegaucher",
+          "revision": "40f8a2ba4d01cbc2c7a6853f6fd8351bac2cb0b4",
+          "path": "juliaframe-research/development/relational_reference_v01/two-views.md",
+          "raw_url": "https://raw.githubusercontent.com/blakegaucher/blakegaucher/40f8a2ba4d01cbc2c7a6853f6fd8351bac2cb0b4/juliaframe-research/development/relational_reference_v01/two-views.md",
+          "evidence_locators": [
+            {
+              "start_line": 3,
+              "end_line": 14,
+              "what_it_locates": "Attribution, constructed example, and assumptions",
+              "display_url": "https://github.com/blakegaucher/blakegaucher/blob/40f8a2ba4d01cbc2c7a6853f6fd8351bac2cb0b4/juliaframe-research/development/relational_reference_v01/two-views.md#L3-L14"
+            }
+          ]
+        }
+      ],
+      "independent_corroboration": {
+        "status": "NOT_ESTABLISHED",
+        "scope": "Claim as indexed; review of the same owner record is not independent corroboration.",
+        "related_method_reference": {
+          "url": "https://docs.opencv.org/4.13.0/dd/d53/tutorial_py_depthmap.html",
+          "locator": "Basics — disparity equation",
+          "supports": "Standard stereo disparity relation only; does not corroborate JuliaFrame attribution or effectiveness."
+        }
+      }
+    },
+    {
+      "id": "JF-02",
+      "title": "Eagle–Cup-in-Hand and DGAP-3D",
+      "evidence_level": "public_research_proposals",
+      "claim": "Record 01 credits Blake Gaucher with the proposals and records the missing blind comparison or physical reveal.",
+      "does_not_establish": "The separate historical oval result does not directly test these proposals.",
+      "sources": [
+        {
+          "url": "https://github.com/blakegaucher/blakegaucher/blob/7c24ab280eef956ad38956cb132fcb22af31d6e9/evidence/2026-12-11-public-checks.md",
+          "repository": "blakegaucher/blakegaucher",
+          "revision": "7c24ab280eef956ad38956cb132fcb22af31d6e9",
+          "path": "evidence/2026-12-11-public-checks.md",
+          "raw_url": "https://raw.githubusercontent.com/blakegaucher/blakegaucher/7c24ab280eef956ad38956cb132fcb22af31d6e9/evidence/2026-12-11-public-checks.md",
+          "evidence_locators": [
+            {
+              "start_line": 39,
+              "end_line": 49,
+              "what_it_locates": "Two proposals, missing evidence, and separate oval result",
+              "display_url": "https://github.com/blakegaucher/blakegaucher/blob/7c24ab280eef956ad38956cb132fcb22af31d6e9/evidence/2026-12-11-public-checks.md#L39-L49"
+            }
+          ]
+        }
+      ],
+      "independent_corroboration": {
+        "status": "NOT_ESTABLISHED",
+        "scope": "Claim as indexed; review of the same owner record is not independent corroboration."
+      }
+    },
+    {
+      "id": "JF-03",
+      "title": "Natural Observation and Calibrated Reconstruction",
+      "evidence_level": "public_protocol_proposal_and_synthetic_checks",
+      "claim": "Release JF-2026-12-08-01 describes a proposed observation, calibration and reconstruction protocol. The archive reports 12/12 synthetic reference checks.",
+      "does_not_establish": "Those checks do not validate the protocol on a physical specimen or establish that time loops.",
+      "sources": [
+        {
+          "url": "https://github.com/blakegaucher/blakegaucher/blob/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/theories/2026-12-08-light-shadow-and-temporal-clarification.md",
+          "repository": "blakegaucher/blakegaucher",
+          "revision": "f264b2c82ee401f93874ee4f61dd79e327a47323",
+          "path": "juliaframe-research/theories/2026-12-08-light-shadow-and-temporal-clarification.md",
+          "raw_url": "https://raw.githubusercontent.com/blakegaucher/blakegaucher/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/theories/2026-12-08-light-shadow-and-temporal-clarification.md",
+          "evidence_locators": [
+            {
+              "start_line": 20,
+              "end_line": 36,
+              "what_it_locates": "Proposed protocol and temporal boundary",
+              "display_url": "https://github.com/blakegaucher/blakegaucher/blob/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/theories/2026-12-08-light-shadow-and-temporal-clarification.md#L20-L36"
+            },
+            {
+              "start_line": 38,
+              "end_line": 49,
+              "what_it_locates": "Reported synthetic tests and limits",
+              "display_url": "https://github.com/blakegaucher/blakegaucher/blob/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/theories/2026-12-08-light-shadow-and-temporal-clarification.md#L38-L49"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/blakegaucher/blakegaucher/blob/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/development/2026-12-08-reference-checks.py",
+          "repository": "blakegaucher/blakegaucher",
+          "revision": "f264b2c82ee401f93874ee4f61dd79e327a47323",
+          "path": "juliaframe-research/development/2026-12-08-reference-checks.py",
+          "raw_url": "https://raw.githubusercontent.com/blakegaucher/blakegaucher/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/development/2026-12-08-reference-checks.py",
+          "evidence_locators": [
+            {
+              "start_line": 7,
+              "end_line": 32,
+              "what_it_locates": "Runnable synthetic checks and assertion",
+              "display_url": "https://github.com/blakegaucher/blakegaucher/blob/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/development/2026-12-08-reference-checks.py#L7-L32"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/blakegaucher/blakegaucher/blob/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/README.md",
+          "repository": "blakegaucher/blakegaucher",
+          "revision": "f264b2c82ee401f93874ee4f61dd79e327a47323",
+          "path": "juliaframe-research/README.md",
+          "raw_url": "https://raw.githubusercontent.com/blakegaucher/blakegaucher/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/README.md",
+          "evidence_locators": [
+            {
+              "start_line": 71,
+              "end_line": 76,
+              "what_it_locates": "Release summary and reported result",
+              "display_url": "https://github.com/blakegaucher/blakegaucher/blob/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/README.md#L71-L76"
+            }
+          ]
+        }
+      ],
+      "independent_corroboration": {
+        "status": "NOT_ESTABLISHED",
+        "scope": "Claim as indexed; review of the same owner record is not independent corroboration."
+      }
+    },
+    {
+      "id": "101-01",
+      "title": "Project 101 Learn",
+      "evidence_level": "public_scope_statement_only",
+      "claim": "The public archive credits Blake Gaucher with restricted research on time-interval sequencing, with the public scope corrected December 9, 2026.",
+      "does_not_establish": "This entry verifies the public description only. No private results, source, mechanisms, or rights to reuse them are disclosed.",
+      "sources": [
+        {
+          "url": "https://github.com/blakegaucher/blakegaucher/blob/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/README.md",
+          "repository": "blakegaucher/blakegaucher",
+          "revision": "f264b2c82ee401f93874ee4f61dd79e327a47323",
+          "path": "juliaframe-research/README.md",
+          "raw_url": "https://raw.githubusercontent.com/blakegaucher/blakegaucher/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/README.md",
+          "evidence_locators": [
+            {
+              "start_line": 77,
+              "end_line": 77,
+              "what_it_locates": "Public scope and December 9 correction",
+              "display_url": "https://github.com/blakegaucher/blakegaucher/blob/f264b2c82ee401f93874ee4f61dd79e327a47323/juliaframe-research/README.md#L77"
+            }
+          ]
+        }
+      ],
+      "independent_corroboration": {
+        "status": "NOT_ESTABLISHED",
+        "scope": "Claim as indexed; review of the same owner record is not independent corroboration."
+      }
+    }
+  ],
+  "previous_version": "https://github.com/blakegaucher/blakegaucher/blob/35e32169288014d7bc87a42cdce25bbe68f6babf/evidence/2026-12-16-public-claim-index.v1.json",
+  "change_summary": "Adds raw text URLs and exact line locators, distinguishes independent corroboration from standard-method references, and aligns Ava wording to the cited source. No claim was promoted."
+}
