@@ -75,6 +75,12 @@ The workspace deliberately separates:
 
 **Status:** Experimental research and development
 
+#### Ava | An offline exploration prototype
+
+I built Ava through Ancient Immortal Art to explore a simple idea: try a different route without changing home. In an offline simulation, two alternate routes left Home unchanged, and the log showed that Stop blocked the next action. Ava’s source stays private.
+
+In August 2025, a ChatGPT conversation proposed turning Ava’s Baseline Comfort module into a reusable template. I agreed it could be offered to others, with mutual approval and privacy safeguards. That was a first for something I’d built.
+
 ---
 
 ## 🧪 Research Approach
