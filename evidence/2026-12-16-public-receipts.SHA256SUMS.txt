@@ -1,0 +1,2 @@
+77260b4ee363c6f91e944ba49c77ba0d6ece906cfc0a8aa0337e8a119d354f02  claim-index.v1.1.json
+e9fe9131245807a76f680e25cc6be27a15a2a56fd1b17251fde47c6f309e7edd  attribution-receipt.md
