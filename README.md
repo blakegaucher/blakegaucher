@@ -9,6 +9,8 @@
 
 **Interested in working together?** I welcome replication reports, counterexamples and proposals for funded research in AI evaluation, computer vision and creative technology. [Propose a joint test on GitHub](https://github.com/blakegaucher/blakegaucher/issues) with a question and a public example. Please leave out confidential material.
 
+**Verify or cite.** Reviewers can use the pinned claim index above to open the exact source and evidence lines. Use the [file checksums](https://github.com/blakegaucher/blakegaucher/blob/65359c1b22e1338c88085e27ea07f4da430a4ed6/evidence/2026-12-16-public-receipts.SHA256SUMS.txt) to check a downloaded copy, or the [AI Activity Receipt citation file](https://github.com/blakegaucher/ai-activity-receipt/blob/main/CITATION.cff) to credit the software. A matching file verifies integrity, not the claim itself.
+
 [Reproduce the software checks](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/EXTERNAL-REPRODUCTION-HANDOFF.md) · [Evaluator pack](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/PROSPECTIVE-EVALUATOR-PACK.md) · [Security policy](https://github.com/blakegaucher/ai-activity-receipt/blob/main/SECURITY.md)
 
 ---
