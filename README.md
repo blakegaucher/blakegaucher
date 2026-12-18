@@ -55,6 +55,14 @@ This work remains separate from the AI Activity Receipt: solver benchmark result
 
 ---
 
+### Sports analytics | NFL Big Data Bowl 2027
+
+*December 18, 2026 · In preparation*
+
+Ancient Immortal Art is preparing an independent Open Track entry for the [NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027). The project asks when a movement measured at the Combine is comparable enough to a movement in a game to inform film review. This is a preparation update, not a submission or a release of competition materials.
+
+---
+
 ### JuliaFrame | public research notes
 
 Viewer, Viewed, and View-site describe three roles in an observation or task. The public archive includes a task-relative mathematical model, executable examples, and negative results. The projection examples use standard camera geometry; an advantage on independent natural-image or hidden-geometry tasks has not been established.
