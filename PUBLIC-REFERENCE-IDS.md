@@ -19,3 +19,5 @@ These are general shop references that inspired the vocabulary. They do not deco
 - Establish a reference before comparing: [*Machinery’s Handbook*, 31st ed., p. 631, Datum Referencing](https://online.flippingbook.com/view/954192180/695/).
 - Tell the reader how the view is arranged: [31st ed., p. 639, Arrangement of Views](https://online.flippingbook.com/view/954192180/703/).
 - Check a defined limit rather than guessing: [31st ed., Space Width and Tooth-Thickness Inspection, GO and NOT GO Gages](https://online.flippingbook.com/view/954046886/1013/).
+
+> **AIA-LOOKUP-v1 · Reference notice:** An AIA-P number is a lookup label, not a verification verdict. The public index does not include the private crosswalk. Use the original public citation for public review.
