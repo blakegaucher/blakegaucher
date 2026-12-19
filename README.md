@@ -1,10 +1,12 @@
 # Blake Gaucher | AI provenance & creative technology
 
-I work under **Ancient Immortal Art**. My research asks what someone else can verify from an AI action record, a change of viewpoint or a movement trace.
+I build tools for auditing AI claims and study how visual patterns transfer to new settings. I publish under **Ancient Immortal Art**.
+
+[Interactive portfolio](https://blake-gaucher.suedecarnation4.chatgpt.site) · [Kaggle catalogue](https://github.com/blakegaucher/blakegaucher/blob/main/KAGGLE.md) · [12 interactive geometry examples](https://blake-gaucher.suedecarnation4.chatgpt.site/lab.html)
 
 - **[AI Activity Receipt](https://github.com/blakegaucher/ai-activity-receipt)** · I build software for auditing AI agent actions. A receipt links the requested operation, its authorization, the recorded outcome and supporting evidence. [Inspect a simulated blocked action](https://github.com/blakegaucher/ai-activity-receipt/blob/main/examples/sample-receipt-human-readable.md).
 - **[JuliaFrame](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/README.md)** · I study how camera pose, scene geometry and measurement error affect what a viewer can infer. [Try a two-view depth calculation](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/development/relational_reference_v01/two-views.md).
-- **[NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/acma-combine-to-nfl)** · I tested whether speed retention through a Combine cut helped predict movement on NFL routes. Across 57 receivers the added measurement showed no reliable gain.
+- **[Kaggle research](https://www.kaggle.com/blakegaucher)** · Four entries on coding-agent audits, sports analytics and visual reasoning. [Read the methods, results and limitations](https://github.com/blakegaucher/blakegaucher/blob/main/KAGGLE.md).
 
 **[What can a change of view prove?](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/theories/2026-12-18-what-a-view-can-prove.md)** A two-point alignment can predict a hidden third point. Permit a mirror image and a second answer fits. Explore 12 worked questions with equations, counterexamples and [reproducible checks](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/verification/2026-12-18-worked-checks.md).
 
@@ -28,13 +30,15 @@ For a consequential completion, [rule INV-03](https://github.com/blakegaucher/ai
 
 **Technical prototype.** The software derives receipts from canonical activity records and tests schemas and invariants against synthetic cases. Human benefit, commercial value, security, standards conformance and legal compliance remain unproven.
 
+**[Gemma 4 Developer Agent Paper Track](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/auditing-coding-agents-with-verifiable-activity-re)** · On 34 fictional cases, a conservative policy matched 18 authored decisions but accepted none of the eight supported claims. An audit that never accepts a claim can look safe while sending every case back for review or rejection.
+
 ### Prospective evaluators
 
 I’m interested in how small teams verify AI-assisted reports. The [evaluator pack](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/PROSPECTIVE-EVALUATOR-PACK.md) outlines a single workflow, a bounded evaluation and what to exclude for confidentiality. A finding that the workflow saves no time would be useful. Pricing and demand remain unvalidated.
 
 ### ARC reasoning and solver research
 
-I study reproducible solver development with fixed evaluation boundaries and retained negative results. Solver performance is a separate research question from the usefulness of an AI activity record.
+I use local object anchors and bounded program search to make candidate rules inspectable. The [Paper Track study](https://www.kaggle.com/competitions/arc-prize-2026-paper-track/writeups/anchor-composition-reasoning-for-arc-agi-2) reported 9 exact solutions in a development set of 600 tasks. The [separate ARC-AGI-2 code entry](https://www.kaggle.com/blakegaucher/competitions) scored 0.00 on Kaggle. Matching demonstrations exactly still leaves a generalization problem.
 
 ---
 
@@ -76,7 +80,7 @@ Ava explores whether a system can try alternate routes while preserving a fixed 
 
 For prospective tests I aim to record predictions before the reveal, preserve earlier versions and specify what would count against the claim. Ancient Immortal Art is an early-stage independent creative and technology practice.
 
-*ChatGPT assisted with technical writing, verification examples and editing for this December 18 update.*
+*I use Julia, my ChatGPT assistant, for technical writing, code review and mathematical checks. I remain responsible for the research and conclusions.*
 
 ## How to credit this work
 
