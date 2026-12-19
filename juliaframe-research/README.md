@@ -4,6 +4,9 @@
 
 Blake Gaucher, Ancient Immortal Art | JuliaFrame. [Read Blake’s words in context.](theories/2026-11-29-owner-clarification-supplement.md)
 
+**[What can a change of view prove?](theories/2026-12-18-what-a-view-can-prove.md)** · December 18, 2026  
+Predict a covered corner, move a light or check whether recurring angles really line up. The new note connects 12 questions to established methods, explicit assumptions and [arithmetic checks](verification/2026-12-18-worked-checks.md). Each empirical claim keeps its original evidence status.
+
 Imagine two characters watching the same doorway. One stands in the hall and sees who enters. The other, inside the room, sees what the visitor is carrying. To describe either account, name the **Viewer** (whose account you are following), the **Viewed** (the visitor), and the **View-site** (the place and conditions from which the visitor can be seen). You can name those roles even while the visitor’s identity is unknown.
 
 **What changes when the viewer moves?** In our camera example, a mark at either of two possible depths appears at the same pixel. Move the camera one unit to the right, keeping its direction and calibration fixed. The nearer candidate shifts 80 pixels to the left and the farther one shifts 40. One reading can now distinguish the candidates if it is precise enough. The geometry is standard. Blake’s contribution here is the way the three roles frame the question and make clear what information is missing. [Try the two-view example.](development/relational_reference_v01/two-views.md)
