@@ -1,10 +1,21 @@
 # Blake Gaucher · Kaggle research catalogue
 
-**Ancient Immortal Art** · [Kaggle profile](https://www.kaggle.com/blakegaucher) · [Interactive portfolio](https://blake-gaucher.suedecarnation4.chatgpt.site) · [GitHub](https://github.com/blakegaucher) · 19 December 2026
+**Ancient Immortal Art** · [Kaggle profile](https://www.kaggle.com/blakegaucher) · [Interactive portfolio](https://blake-gaucher.suedecarnation4.chatgpt.site) · [GitHub](https://github.com/blakegaucher) · Updated 20 December 2026
 
 I build tools for auditing AI actions and study how visual reasoning transfers to unfamiliar problems. These four Kaggle entries cover coding agents, receiver movement and abstract reasoning.
 
 There are **three submitted writeups and one scored code entry**. Kaggle lists the two ARC tracks separately. The related [ARC project page](https://www.kaggle.com/writeups/blakegaucher/transparent-anchor-composition-reasoning-for-arc-a) is a companion, so it adds no further entry. Dates follow Kaggle’s display. The NFL entry appeared on December 19 UTC, the evening of December 18 in Toronto.
+
+## Which result should I open?
+
+| Record | Question | Result |
+|---|---|---|
+| [Gemma 4 · Paper](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/auditing-coding-agents-with-verifiable-activity-re) | Could a strict verifier recognize a supported claim? | It accepted 0 of 8 supported claims in a fictional study. |
+| [NFL Big Data Bowl · Open](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/acma-combine-to-nfl) | Did cut speed retention predict NFL movement beyond the baseline? | No reliable improvement across 57 receivers. |
+| [ARC Prize · Paper](https://www.kaggle.com/competitions/arc-prize-2026-paper-track/writeups/anchor-composition-reasoning-for-arc-agi-2) | Did one more symmetry rule help on the development set? | Exact solutions rose from 8 to 9 out of 600. |
+| [ARC-AGI-2 · Code](https://www.kaggle.com/blakegaucher/competitions) | Did the submitted solver score on Kaggle? | Public and private scores were both 0.00. |
+
+[Try a fictional receipt review](https://blake-gaucher.suedecarnation4.chatgpt.site/#work) · [Explore the separate studio evidence guide](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html)
 
 ## Gemma 4 Developer Agent · Paper Track
 
