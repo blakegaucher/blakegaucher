@@ -2,7 +2,7 @@
 
 I build tools for auditing AI claims and study how visual patterns transfer to new settings. I publish under **Ancient Immortal Art**.
 
-[Interactive portfolio](https://blake-gaucher.suedecarnation4.chatgpt.site) · [Kaggle catalogue](https://github.com/blakegaucher/blakegaucher/blob/main/KAGGLE.md) · [12 interactive geometry examples](https://blake-gaucher.suedecarnation4.chatgpt.site/lab.html)
+[Interactive portfolio](https://blake-gaucher.suedecarnation4.chatgpt.site) · [Kaggle catalogue](https://github.com/blakegaucher/blakegaucher/blob/main/KAGGLE.md) · [12 interactive geometry examples](https://blake-gaucher.suedecarnation4.chatgpt.site/lab.html) · [Verify a claim](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html)
 
 - **[AI Activity Receipt](https://github.com/blakegaucher/ai-activity-receipt)** · I build software for auditing AI agent actions. A receipt links the requested operation, its authorization, the recorded outcome and supporting evidence. [Inspect a simulated blocked action](https://github.com/blakegaucher/ai-activity-receipt/blob/main/examples/sample-receipt-human-readable.md).
 - **[JuliaFrame](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/README.md)** · I study how camera pose, scene geometry and measurement error affect what a viewer can infer. [Try a two-view depth calculation](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/development/relational_reference_v01/two-views.md).
@@ -10,7 +10,9 @@ I build tools for auditing AI claims and study how visual patterns transfer to n
 
 **[What can a change of view prove?](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/theories/2026-12-18-what-a-view-can-prove.md)** A two-point alignment can predict a hidden third point. Permit a mirror image and a second answer fits. Explore 12 worked questions with equations, counterexamples and [reproducible checks](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/verification/2026-12-18-worked-checks.md).
 
-[Hugging Face](https://huggingface.co/Ancient-immortal41) · [Evidence and attribution](#how-to-credit-this-work)
+**Try a review.** [Did the agent send the report?](https://blake-gaucher.suedecarnation4.chatgpt.site/#work) Make your call, then [inspect the evidence](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html#AIAR-01). For another example, try [Julia’s field guide on Hugging Face](https://huggingface.co/spaces/Ancient-immortal41/Julia-Field-Guide). It uses prepared answers and a fictional publishing decision.
+
+[Hugging Face profile](https://huggingface.co/Ancient-immortal41) · [Studio Instagram](https://www.instagram.com/julia.ancientimmortalart/) · [Evidence and attribution](#how-to-credit-this-work)
 
 **Interested in working together?** I welcome replication reports, counterexamples and proposals for funded research in AI evaluation, computer vision and creative technology. [Propose a joint test on GitHub](https://github.com/blakegaucher/blakegaucher/issues) with a question and a public example. Please leave out confidential material.
 
@@ -22,7 +24,7 @@ I build tools for auditing AI claims and study how visual patterns transfer to n
 
 ### AI Activity Receipt
 
-[![Receipt validation](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/validate-receipts.yml/badge.svg)](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/validate-receipts.yml) [![CodeQL](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/codeql.yml/badge.svg)](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/codeql.yml)
+[![Receipt validation](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/validate-receipts.yml/badge.svg)](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/validate-receipts.yml) [![CodeQL](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/codeql.yml/badge.svg)](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/codeql.yml) [![Read-only endpoint tests](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/readonly-pilot.yml/badge.svg?branch=main)](https://github.com/blakegaucher/ai-activity-receipt/actions/workflows/readonly-pilot.yml)
 
 **A practical check.** Can a reviewer tell whether an agent had authority to complete a task? In the [sample receipt](https://github.com/blakegaucher/ai-activity-receipt/blob/main/examples/sample-receipt-human-readable.md), the agent attempted to send an email. Authorization was denied, the action was blocked and verification remained pending.
 
@@ -85,6 +87,8 @@ For prospective tests I aim to record predictions before the reveal, preserve ea
 ## How to credit this work
 
 [Dated research record](https://github.com/blakegaucher/blakegaucher/blob/7c24ab280eef956ad38956cb132fcb22af31d6e9/evidence/2026-12-11-public-checks.md) · Software checks, a missed timestamp and open hypotheses · [Public attribution receipt](https://github.com/blakegaucher/blakegaucher/blob/2c8deeb5766045fcbc402a51f4995163ab747f94/evidence/2026-12-16-public-attribution-receipt.md) · [Machine-readable claim index](https://github.com/blakegaucher/blakegaucher/blob/422d4d848cfa48bf4614b216f59b1b46501d0275/evidence/2026-12-16-public-claim-index.v1.1.json)
+
+**Check a downloaded copy.** The [evidence guide](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html) links seven claims to thirteen passages across nine source files. Its [local file check](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html#compare) compares the index or receipt with the published SHA-256 digest in your browser.
 
 **Verify or cite.** Reviewers can use the pinned claim index above to open the exact source and evidence lines. Use the [file checksums](https://github.com/blakegaucher/blakegaucher/blob/65359c1b22e1338c88085e27ea07f4da430a4ed6/evidence/2026-12-16-public-receipts.SHA256SUMS.txt) to check a downloaded copy, or the [AI Activity Receipt citation file](https://github.com/blakegaucher/ai-activity-receipt/blob/main/CITATION.cff) to credit the software. A matching checksum verifies file integrity. Each claim still needs its own evidence.
 
