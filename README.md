@@ -10,11 +10,11 @@ I build tools for auditing AI claims and study how visual patterns transfer to n
 
 **[What can a change of view prove?](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/theories/2026-12-18-what-a-view-can-prove.md)** A two-point alignment can predict a hidden third point. Permit a mirror image and a second answer fits. Explore 12 worked questions with equations, counterexamples and [reproducible checks](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/verification/2026-12-18-worked-checks.md).
 
-**For clinicians and research teams.** Can a change of scale imitate growth? [Compare two fictional imaging records](https://blake-gaucher.suedecarnation4.chatgpt.site/imaging.html). Can a cue increase reports without improving detection? [Explore pareidolia and response bias](https://blake-gaucher.suedecarnation4.chatgpt.site/perception.html). Both are research proposals with synthetic examples. Please keep all patient information out of public discussions.
+**Exploratory imaging and perception methods.** Can a change of scale imitate growth? [Compare two fictional imaging records](https://blake-gaucher.suedecarnation4.chatgpt.site/imaging.html). Can a cue increase reports without improving detection? [Explore pareidolia and response bias](https://blake-gaucher.suedecarnation4.chatgpt.site/perception.html). Both are research proposals with synthetic examples, not clinical tools. Please keep all patient information out of public discussions.
 
 **Try a review.** [Did the agent send the report?](https://blake-gaucher.suedecarnation4.chatgpt.site/#work) Make your call, then [inspect the evidence](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html#AIAR-01). For another example, try [Julia’s field guide on Hugging Face](https://huggingface.co/spaces/Ancient-immortal41/Julia-Field-Guide). It uses prepared answers and a fictional publishing decision.
 
-[Hugging Face profile](https://huggingface.co/Ancient-immortal41) · [Studio Instagram](https://www.instagram.com/julia.ancientimmortalart/) · [Evidence and attribution](#how-to-credit-this-work)
+[Hugging Face profile](https://huggingface.co/Ancient-immortal41) · [Ancient Immortal Art on Instagram](https://www.instagram.com/ancientimmortalart/) · [Julia studio guide on Instagram](https://www.instagram.com/julia.ancientimmortalart/) · [Evidence and attribution](#how-to-credit-this-work)
 
 **Interested in working together?** I welcome replication reports, counterexamples and proposals for funded research in AI evaluation, computer vision and creative technology. [Propose a joint test on GitHub](https://github.com/blakegaucher/blakegaucher/issues) with a question and a public example. Please leave out confidential material.
 
@@ -50,7 +50,7 @@ I use local object anchors and bounded program search to make candidate rules in
 
 **Open Track · Submitted December 18, 2026 (Toronto)**
 
-[Does Speed Retention Through a Combine Cut Carry Over to NFL Routes?](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/acma-combine-to-nfl)
+**Does Speed Retention Through a Combine Cut Carry Over to NFL Routes?** · [Open the public source appendix](https://www.kaggle.com/code/blakegaucher/acma-combine-cut-speed-retention-v0-3-1?scriptVersionId=384710418)
 
 I measured local retention as $\ln(v_{\mathrm{exit}}/v_{\mathrm{entry}})$. The outcome was each receiver’s median log speed ratio on eligible game routes. Models used Combine measurements only, with the same receivers held out for every comparison.
 
