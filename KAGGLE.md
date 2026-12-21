@@ -11,7 +11,7 @@ There are **three submitted writeups and one scored code entry**. Kaggle lists t
 | Record | Question | Result |
 |---|---|---|
 | [Gemma 4 · Paper](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/auditing-coding-agents-with-verifiable-activity-re) | Could a strict verifier recognize a supported claim? | It accepted 0 of 8 supported claims in a fictional study. |
-| [NFL Big Data Bowl · Open](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/acma-combine-to-nfl) | Did cut speed retention predict NFL movement beyond the baseline? | No reliable improvement across 57 receivers. |
+| [NFL Big Data Bowl · public source appendix](https://www.kaggle.com/code/blakegaucher/acma-combine-cut-speed-retention-v0-3-1?scriptVersionId=384710418) | Did cut speed retention predict NFL movement beyond the baseline? | No reliable improvement across 57 receivers. |
 | [ARC Prize · Paper](https://www.kaggle.com/competitions/arc-prize-2026-paper-track/writeups/anchor-composition-reasoning-for-arc-agi-2) | Did one more symmetry rule help on the development set? | Exact solutions rose from 8 to 9 out of 600. |
 | [ARC-AGI-2 · Code](https://www.kaggle.com/blakegaucher/competitions) | Did the submitted solver score on Kaggle? | Public and private scores were both 0.00. |
 
@@ -33,7 +33,7 @@ The final-answer checker matched 8 of 34 authored labels, the lightweight valida
 ## NFL Big Data Bowl 2027 · Open Track
 
 **Submitted · 19 Dec 2026**  
-[Does Speed Retention Through a Combine Cut Carry Over to NFL Routes?](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/acma-combine-to-nfl)
+**Does Speed Retention Through a Combine Cut Carry Over to NFL Routes?**
 
 Adding Combine speed retention to standard tests, entry speed and turn angle reduced prediction error for 31 receivers and increased it for 26. The increases were slightly larger in total. I found no reliable gain.
 
@@ -41,7 +41,7 @@ For 57 receivers, I fitted local velocities around a turn and measured retention
 
 **What I learned.** The paired improvement was −0.0000146 log-ratio units. The conditional 95% interval [−0.0013223, +0.0012822] held predictions fixed. Before comparing clips, check that each captures the intended turn and exit. This is a proposed film check, not a player grade. The public notebook is an unexecuted source adaptation.
 
-[Read the study](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/acma-combine-to-nfl) · [Source appendix](https://www.kaggle.com/code/blakegaucher/acma-combine-cut-speed-retention-v0-3-1?scriptVersionId=384710418)
+[Public source appendix, version 1](https://www.kaggle.com/code/blakegaucher/acma-combine-cut-speed-retention-v0-3-1?scriptVersionId=384710418) · Kaggle showed the writeup as submitted; public writeup access has not been verified.
 
 ## ARC Prize 2026 · Paper Track
 
