@@ -10,6 +10,8 @@ I build tools for auditing AI claims and study how visual patterns transfer to n
 
 **[What can a change of view prove?](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/theories/2026-12-18-what-a-view-can-prove.md)** A two-point alignment can predict a hidden third point. Permit a mirror image and a second answer fits. Explore 12 worked questions with equations, counterexamples and [reproducible checks](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/verification/2026-12-18-worked-checks.md).
 
+**For clinicians and research teams.** Can a change of scale imitate growth? [Compare two fictional imaging records](https://blake-gaucher.suedecarnation4.chatgpt.site/imaging.html). Can a cue increase reports without improving detection? [Explore pareidolia and response bias](https://blake-gaucher.suedecarnation4.chatgpt.site/perception.html). Both are research proposals with synthetic examples. Please keep all patient information out of public discussions.
+
 **Try a review.** [Did the agent send the report?](https://blake-gaucher.suedecarnation4.chatgpt.site/#work) Make your call, then [inspect the evidence](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html#AIAR-01). For another example, try [Julia’s field guide on Hugging Face](https://huggingface.co/spaces/Ancient-immortal41/Julia-Field-Guide). It uses prepared answers and a fictional publishing decision.
 
 [Hugging Face profile](https://huggingface.co/Ancient-immortal41) · [Studio Instagram](https://www.instagram.com/julia.ancientimmortalart/) · [Evidence and attribution](#how-to-credit-this-work)
