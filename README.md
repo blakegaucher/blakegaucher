@@ -1,5 +1,7 @@
 # Blake Gaucher | AI provenance & creative technology
 
+**ᑊᓬᐁᐠ ᑰᓭ** *(tentative Woods Cree phonetic rendering of Blake Gaucher; fluent-speaker corrections welcome).*
+
 **Hello · tânisi · ᑖᓂᓯ**
 
 *English · Plains Cree (Roman orthography) · Plains Cree (syllabics).* [Greeting reference](https://itwewina.altlab.app/word/t%C3%A2nisi@phrase/) · [Parallel-script source](https://creeliteracy.org/2016/10/07/sylvia-mcadam/)
