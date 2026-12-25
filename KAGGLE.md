@@ -1,10 +1,10 @@
 # Blake Gaucher · Kaggle research catalogue
 
-**Ancient Immortal Art** · [Kaggle profile](https://www.kaggle.com/blakegaucher) · [Interactive portfolio](https://blake-gaucher.suedecarnation4.chatgpt.site) · [GitHub](https://github.com/blakegaucher) · Updated 20 December 2026
+**Ancient Immortal Art** · [Kaggle profile](https://www.kaggle.com/blakegaucher) · [Interactive portfolio](https://blake-gaucher.suedecarnation4.chatgpt.site) · [GitHub](https://github.com/blakegaucher) · Updated 25 December 2026
 
-I build tools for auditing AI actions and study how visual reasoning transfers to unfamiliar problems. These four Kaggle entries cover coding agents, receiver movement and abstract reasoning.
+I build tools for auditing AI actions and study how visual reasoning transfers to unfamiliar problems. The entries below cover coding agents, receiver movement, abstract reasoning and integer-program synthesis.
 
-There are **three submitted writeups and one scored code entry**. Kaggle lists the two ARC tracks separately. The related [ARC project page](https://www.kaggle.com/writeups/blakegaucher/transparent-anchor-composition-reasoning-for-arc-a) is a companion, so it adds no further entry.
+There are **three submitted writeups and two scored code entries** as of 25 December 2026. No awards are claimed, and the scores use different evaluation systems. Kaggle lists the two ARC tracks separately. The related [ARC project page](https://www.kaggle.com/writeups/blakegaucher/transparent-anchor-composition-reasoning-for-arc-a) is a companion, so it adds no further entry.
 
 Dates follow Kaggle’s display. The NFL entry appeared on December 19 UTC, the evening of December 18 in Toronto.
 
@@ -16,6 +16,7 @@ Dates follow Kaggle’s display. The NFL entry appeared on December 19 UTC, the 
 | [NFL Big Data Bowl · public source appendix](https://www.kaggle.com/code/blakegaucher/acma-combine-cut-speed-retention-v0-3-1?scriptVersionId=384710418) | Did cut speed retention predict NFL movement beyond the baseline? | No reliable improvement across 57 receivers. |
 | [ARC Prize · Paper](https://www.kaggle.com/competitions/arc-prize-2026-paper-track/writeups/anchor-composition-reasoning-for-arc-agi-2) | Did one more symmetry rule help on the development set? | Exact solutions rose from 8 to 9 out of 600. |
 | [ARC-AGI-2 · Code](https://www.kaggle.com/blakegaucher/competitions) | Did the submitted solver score on Kaggle? | Public and private scores were both 0.00. |
+| [Santa 2026 · Leaderboard](https://www.kaggle.com/competitions/santa-2026/leaderboard) | Did the integer-program entry receive an official score? | Accepted; 423,956 instructions, verified 25 Dec 2026. |
 
 [Try a fictional receipt review](https://blake-gaucher.suedecarnation4.chatgpt.site/#work) · [Explore the separate studio evidence guide](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html)
 
@@ -74,6 +75,17 @@ The submission record describes a bounded solver run over 240 tasks with zero re
 **What I learned.** The useful distinction is between producing a valid file and solving the puzzle. The development result in the separate paper cannot substitute for the competition score. Kaggle lists the placement on my public competition profile.
 
 [Competition record](https://www.kaggle.com/blakegaucher/competitions) · [Scoring rules](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2)
+
+## Santa 2026 · The Elf Calculator
+
+**Scored · verified 25 Dec 2026 (Toronto)**  
+[Official competition leaderboard](https://www.kaggle.com/competitions/santa-2026/leaderboard)
+
+Kaggle reports an accepted score of **423,956 instructions** for Ancient Immortal Art. This is a competition score, not an award or a claim of comparative performance. Leaderboard position changes over time.
+
+## Ongoing work · unscored
+
+[Name That LLM](https://www.kaggle.com/competitions/name-that-llm) has no official score as of 25 December 2026. It is not included in the scored-entry total.
 
 ## Working with Julia
 
