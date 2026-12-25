@@ -79,7 +79,7 @@ The finding is inconclusive. It neither demonstrates equivalence nor supports a 
 
 **Scored · verified 25 December 2026 (Toronto)** · [Official competition leaderboard](https://www.kaggle.com/competitions/santa-2026/leaderboard)
 
-Kaggle reports an accepted score of **423,956 instructions** for Ancient Immortal Art. This is a competition score, not an award. Leaderboard position changes over time. Ongoing work without an official score is excluded from scored-entry counts.
+Kaggle reports a best accepted score of **313,865 instructions** for Ancient Immortal Art, down from the earlier accepted 423,956 (25.97% fewer instructions). This is a competition score, not an award. Leaderboard position changes over time. Ongoing work without an official score is excluded from scored-entry counts.
 
 ### JuliaFrame | public research notes
 
