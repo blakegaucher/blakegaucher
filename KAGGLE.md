@@ -16,7 +16,7 @@ Dates follow Kaggle’s display. The NFL entry appeared on December 19 UTC, the 
 | [NFL Big Data Bowl · public source appendix](https://www.kaggle.com/code/blakegaucher/acma-combine-cut-speed-retention-v0-3-1?scriptVersionId=384710418) | Did cut speed retention predict NFL movement beyond the baseline? | No reliable improvement across 57 receivers. |
 | [ARC Prize · Paper](https://www.kaggle.com/competitions/arc-prize-2026-paper-track/writeups/anchor-composition-reasoning-for-arc-agi-2) | Did one more symmetry rule help on the development set? | Exact solutions rose from 8 to 9 out of 600. |
 | [ARC-AGI-2 · Code](https://www.kaggle.com/blakegaucher/competitions) | Did the submitted solver score on Kaggle? | Public and private scores were both 0.00. |
-| [Santa 2026 · Leaderboard](https://www.kaggle.com/competitions/santa-2026/leaderboard) | Did the integer-program entry receive an official score? | Accepted; 423,956 instructions, verified 25 Dec 2026. |
+| [Santa 2026 · Leaderboard](https://www.kaggle.com/competitions/santa-2026/leaderboard) | Did the integer-program entry receive an official score? | Best accepted score: 313,865 instructions, verified 25 Dec 2026. |
 
 [Try a fictional receipt review](https://blake-gaucher.suedecarnation4.chatgpt.site/#work) · [Explore the separate studio evidence guide](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html)
 
@@ -81,7 +81,7 @@ The submission record describes a bounded solver run over 240 tasks with zero re
 **Scored · verified 25 Dec 2026 (Toronto)**  
 [Official competition leaderboard](https://www.kaggle.com/competitions/santa-2026/leaderboard)
 
-Kaggle reports an accepted score of **423,956 instructions** for Ancient Immortal Art. This is a competition score, not an award or a claim of comparative performance. Leaderboard position changes over time.
+Kaggle reports a best accepted score of **313,865 instructions** for Ancient Immortal Art, down from the earlier accepted 423,956 (25.97% fewer instructions). This is a competition score, not an award or a claim of comparative performance. Leaderboard position changes over time.
 
 ## Ongoing work · unscored
 
