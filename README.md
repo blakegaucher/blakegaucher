@@ -1,5 +1,9 @@
 # Blake Gaucher | AI provenance & creative technology
 
+**Hello · tânisi · ᑖᓂᓯ**
+
+*English · Plains Cree (Roman orthography) · Plains Cree (syllabics).* [Greeting reference](https://itwewina.altlab.app/word/t%C3%A2nisi@phrase/) · [Parallel-script source](https://creeliteracy.org/2016/10/07/sylvia-mcadam/)
+
 I build tools for auditing AI claims and study how visual patterns transfer to new settings. I publish under **Ancient Immortal Art**.
 
 [Interactive portfolio](https://blake-gaucher.suedecarnation4.chatgpt.site) · [Studio storefront](https://blake-gaucher.suedecarnation4.chatgpt.site/store) · [Kaggle catalogue](https://github.com/blakegaucher/blakegaucher/blob/main/KAGGLE.md) · [12 interactive geometry examples](https://blake-gaucher.suedecarnation4.chatgpt.site/lab.html) · [Verify a claim](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html)
