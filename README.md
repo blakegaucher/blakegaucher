@@ -17,7 +17,9 @@ I build tools for auditing AI claims and study how visual patterns transfer to n
 
 **[What can a change of view prove?](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/theories/2026-12-18-what-a-view-can-prove.md)** A two-point alignment can predict a hidden third point. Permit a mirror image and a second answer fits. Explore 12 worked questions with equations, counterexamples and [reproducible checks](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/verification/2026-12-18-worked-checks.md).
 
-**Exploratory imaging and perception methods.** Can a change of scale imitate growth? [Compare two fictional imaging records](https://blake-gaucher.suedecarnation4.chatgpt.site/imaging.html). Can a cue increase reports without improving detection? [Explore pareidolia and response bias](https://blake-gaucher.suedecarnation4.chatgpt.site/perception.html). Both are research proposals with synthetic examples, not clinical tools. Please keep all patient information out of public discussions.
+**Exploratory imaging and perception methods.** Can a change of scale imitate growth? [Compare two fictional imaging records](https://blake-gaucher.suedecarnation4.chatgpt.site/imaging.html). Can a cue increase reports without improving detection? [Explore pareidolia and response bias](https://blake-gaucher.suedecarnation4.chatgpt.site/perception.html).
+
+Both are research proposals with synthetic examples, not clinical tools. Please keep all patient information out of public discussions.
 
 **Try a review.** [Did the agent send the report?](https://blake-gaucher.suedecarnation4.chatgpt.site/#work) Make your call, then [inspect the evidence](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html#AIAR-01). For another example, try [Julia’s field guide on Hugging Face](https://huggingface.co/spaces/Ancient-immortal41/Julia-Field-Guide). It uses prepared answers and a fictional publishing decision.
 
@@ -37,7 +39,9 @@ I build tools for auditing AI claims and study how visual patterns transfer to n
 
 **A practical check.** Can a reviewer tell whether an agent had authority to complete a task? In the [sample receipt](https://github.com/blakegaucher/ai-activity-receipt/blob/main/examples/sample-receipt-human-readable.md), the agent attempted to send an email. Authorization was denied, the action was blocked and verification remained pending.
 
-For a consequential completion, [rule INV-03](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/INVARIANTS.md) requires recorded approval, the operation within scope and an approval time no later than the action. Those are necessary checks on a record. An external event still needs independent evidence. [W3C PROV-DM](https://www.w3.org/TR/prov-dm/) supplies a useful comparison for representing activities, entities and agents.
+For a consequential completion, [rule INV-03](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/INVARIANTS.md) requires recorded approval, the operation within scope and an approval time no later than the action.
+
+Those are necessary checks on a record. An external event still needs independent evidence. [W3C PROV-DM](https://www.w3.org/TR/prov-dm/) supplies a useful comparison for representing activities, entities and agents.
 
 **Technical prototype.** The software derives receipts from canonical activity records and tests schemas and invariants against synthetic cases. Human benefit, commercial value, security, standards conformance and legal compliance remain unproven.
 
@@ -61,7 +65,9 @@ I use local object anchors and bounded program search to make candidate rules in
 
 I measured local retention as $\ln(v_{\mathrm{exit}}/v_{\mathrm{entry}})$. The outcome was each receiver’s median log speed ratio on eligible game routes. Models used Combine measurements only, with the same receivers held out for every comparison.
 
-Across **57 receivers**, adding retention to conventional tests, entry speed and turn angle moved mean absolute error from **0.0565404 to 0.0565550**. The paired improvement was **−0.0000146**. The conditional 95% interval ran from **−0.0013223 to +0.0012822** with predictions held fixed. The finding is inconclusive. It neither demonstrates equivalence nor supports a player grade.
+Across **57 receivers**, adding retention to conventional tests, entry speed and turn angle moved mean absolute error from **0.0565404 to 0.0565550**. The paired improvement was **−0.0000146**. The conditional 95% interval ran from **−0.0013223 to +0.0012822** with predictions held fixed.
+
+The finding is inconclusive. It neither demonstrates equivalence nor supports a player grade.
 
 **Film question.** Does the clip show the intended break and the exit, or only the sharpest visible turn? Compare similar approach speeds and turn angles before interpreting the movement. This is a proposed review step. [Dos’Santos et al.](https://pubmed.ncbi.nlm.nih.gov/30094799/) review why those conditions matter.
 
@@ -71,7 +77,9 @@ Across **57 receivers**, adding retention to conventional tests, entry speed and
 
 ### JuliaFrame | public research notes
 
-My framework records three roles. The **Viewer** supplies the reference, the **Viewed** is the subject, and the **View-site** defines the conditions. With a calibrated camera, two different depths can produce the same first image. A second view can separate them if its predicted positions are farther apart than the combined error allowances.
+My framework records three roles. The **Viewer** supplies the reference, the **Viewed** is the subject, and the **View-site** defines the conditions.
+
+With a calibrated camera, two different depths can produce the same first image. A second view can separate them if its predicted positions are farther apart than the combined error allowances.
 
 **What remains open.** The [earlier contour test](./juliaframe-research/verification/2026-11-29-prediction-audit.md) found that 0 of 20 candidate ovals passed all five withheld-segment checks. Natural-image recognition and predictions about concealed surfaces still need independent testing.
 
@@ -101,6 +109,8 @@ For prospective tests I aim to record predictions before the reveal, preserve ea
 
 **Check a downloaded copy.** The [evidence guide](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html) links seven claims to thirteen passages across nine source files. Its [local file check](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html#compare) compares the index or receipt with the published SHA-256 digest in your browser.
 
-**Verify or cite.** Reviewers can use the pinned claim index above to open the exact source and evidence lines. Use the [file checksums](https://github.com/blakegaucher/blakegaucher/blob/65359c1b22e1338c88085e27ea07f4da430a4ed6/evidence/2026-12-16-public-receipts.SHA256SUMS.txt) to check a downloaded copy, or the [AI Activity Receipt citation file](https://github.com/blakegaucher/ai-activity-receipt/blob/main/CITATION.cff) to credit the software. A matching checksum verifies file integrity. Each claim still needs its own evidence.
+**Verify or cite.** Reviewers can use the pinned claim index above to open the exact source and evidence lines. Use the [file checksums](https://github.com/blakegaucher/blakegaucher/blob/65359c1b22e1338c88085e27ea07f4da430a4ed6/evidence/2026-12-16-public-receipts.SHA256SUMS.txt) to check a downloaded copy, or the [AI Activity Receipt citation file](https://github.com/blakegaucher/ai-activity-receipt/blob/main/CITATION.cff) to credit the software.
+
+A matching checksum verifies file integrity. Each claim still needs its own evidence.
 
 Please cite **Blake Gaucher, Ancient Immortal Art**, the project name and a link to the version you used. If you ran an example, include the commit and any changes you made.
