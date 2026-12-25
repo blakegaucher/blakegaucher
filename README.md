@@ -23,9 +23,11 @@ Both are research proposals with synthetic examples, not clinical tools. Please 
 
 **Try a review.** [Did the agent send the report?](https://blake-gaucher.suedecarnation4.chatgpt.site/#work) Make your call, then [inspect the evidence](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html#AIAR-01). For another example, try [Julia’s field guide on Hugging Face](https://huggingface.co/spaces/Ancient-immortal41/Julia-Field-Guide). It uses prepared answers and a fictional publishing decision.
 
-[Hugging Face profile](https://huggingface.co/Ancient-immortal41) · [Ancient Immortal Art on Instagram](https://www.instagram.com/ancientimmortalart/) · [Julia studio guide on Instagram](https://www.instagram.com/julia.ancientimmortalart/) · [Evidence and attribution](#how-to-credit-this-work)
+[LinkedIn](https://www.linkedin.com/in/blake-gaucher-598998404/) · [Hugging Face profile](https://huggingface.co/Ancient-immortal41) · [Ancient Immortal Art on Instagram](https://www.instagram.com/ancientimmortalart/) · [Julia studio guide on Instagram](https://www.instagram.com/julia.ancientimmortalart/) · [Evidence and attribution](#how-to-credit-this-work)
 
 **Interested in working together?** I welcome replication reports, counterexamples and proposals for funded research in AI evaluation, computer vision and creative technology. [Propose a joint test on GitHub](https://github.com/blakegaucher/blakegaucher/issues) with a question and a public example. Please leave out confidential material.
+
+For a bounded review of a public release or pull request, see the [release evidence review pilot](https://blake-gaucher.suedecarnation4.chatgpt.site/#collaborate). The scope is agreed privately before any payment; this is documentary review, not certification or a security audit.
 
 [Reproduce the software checks](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/EXTERNAL-REPRODUCTION-HANDOFF.md) · [Evaluator pack](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/PROSPECTIVE-EVALUATOR-PACK.md) · [Security policy](https://github.com/blakegaucher/ai-activity-receipt/blob/main/SECURITY.md)
 
@@ -79,7 +81,7 @@ The finding is inconclusive. It neither demonstrates equivalence nor supports a 
 
 **Scored · verified 25 December 2026 (Toronto)** · [Official competition leaderboard](https://www.kaggle.com/competitions/santa-2026/leaderboard)
 
-Kaggle reports a best accepted score of **313,865 instructions** for Ancient Immortal Art, down from the earlier accepted 423,956 (25.97% fewer instructions). This is a competition score, not an award. Leaderboard position changes over time. Ongoing work without an official score is excluded from scored-entry counts.
+Kaggle reports a best accepted score of **313,865 instructions** for Ancient Immortal Art, down from the earlier accepted 423,956 (25.97% fewer instructions). This is a competition score, not an award. Leaderboard position changes over time. [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) is ongoing and has no official score as of 25 December 2026; it is excluded from scored-entry counts.
 
 ### JuliaFrame | public research notes
 
