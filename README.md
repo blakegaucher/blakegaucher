@@ -13,7 +13,7 @@ I build tools for auditing AI claims and study how visual patterns transfer to n
 - **[AI Activity Receipt](https://github.com/blakegaucher/ai-activity-receipt)** · I build software for auditing AI agent actions. A receipt links the requested operation, its authorization, the recorded outcome and supporting evidence. [Inspect a simulated blocked action](https://github.com/blakegaucher/ai-activity-receipt/blob/main/examples/sample-receipt-human-readable.md).
 - **[JuliaFrame](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/README.md)** · I study how camera pose, scene geometry and measurement error affect what a viewer can infer. [Try a two-view depth calculation](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/development/relational_reference_v01/two-views.md).
 - **[101 Learn](https://blake-gaucher.suedecarnation4.chatgpt.site/101-learn)** · A video review workflow for comparing fixed frame checkpoints with cue-based review. The free worked example shows why unreviewed intervals should stay marked as gaps.
-- **[Kaggle research](https://www.kaggle.com/blakegaucher)** · Four entries on coding-agent audits, sports analytics and visual reasoning. [Read the methods, results and limitations](https://github.com/blakegaucher/blakegaucher/blob/main/KAGGLE.md).
+- **[Kaggle research](https://www.kaggle.com/blakegaucher)** · Three submitted writeups and two scored entries on coding-agent audits, sports analytics, visual reasoning and integer-program synthesis. [Read the methods, results and limitations](https://github.com/blakegaucher/blakegaucher/blob/main/KAGGLE.md).
 
 **[What can a change of view prove?](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/theories/2026-12-18-what-a-view-can-prove.md)** A two-point alignment can predict a hidden third point. Permit a mirror image and a second answer fits. Explore 12 worked questions with equations, counterexamples and [reproducible checks](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/verification/2026-12-18-worked-checks.md).
 
@@ -74,6 +74,12 @@ The finding is inconclusive. It neither demonstrates equivalence nor supports a 
 [Public source appendix, version 1](https://www.kaggle.com/code/blakegaucher/acma-combine-cut-speed-retention-v0-3-1?scriptVersionId=384710418) · Unexecuted adaptation of the completed analysis. [NFL Big Data Bowl 2027 data](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/data) · [Data terms](https://creativecommons.org/licenses/by-nc/4.0/). No competition data files are distributed here.
 
 ---
+
+### Santa 2026 | The Elf Calculator
+
+**Scored · verified 25 December 2026 (Toronto)** · [Official competition leaderboard](https://www.kaggle.com/competitions/santa-2026/leaderboard)
+
+Kaggle reports an accepted score of **423,956 instructions** for Ancient Immortal Art. This is a competition score, not an award. Leaderboard position changes over time. Ongoing work without an official score is excluded from scored-entry counts.
 
 ### JuliaFrame | public research notes
 
