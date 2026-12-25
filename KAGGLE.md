@@ -4,7 +4,9 @@
 
 I build tools for auditing AI actions and study how visual reasoning transfers to unfamiliar problems. These four Kaggle entries cover coding agents, receiver movement and abstract reasoning.
 
-There are **three submitted writeups and one scored code entry**. Kaggle lists the two ARC tracks separately. The related [ARC project page](https://www.kaggle.com/writeups/blakegaucher/transparent-anchor-composition-reasoning-for-arc-a) is a companion, so it adds no further entry. Dates follow Kaggle’s display. The NFL entry appeared on December 19 UTC, the evening of December 18 in Toronto.
+There are **three submitted writeups and one scored code entry**. Kaggle lists the two ARC tracks separately. The related [ARC project page](https://www.kaggle.com/writeups/blakegaucher/transparent-anchor-composition-reasoning-for-arc-a) is a companion, so it adds no further entry.
+
+Dates follow Kaggle’s display. The NFL entry appeared on December 19 UTC, the evening of December 18 in Toronto.
 
 ## Which result should I open?
 
@@ -37,9 +39,13 @@ The final-answer checker matched 8 of 34 authored labels, the lightweight valida
 
 Adding Combine speed retention to standard tests, entry speed and turn angle reduced prediction error for 31 receivers and increased it for 26. The increases were slightly larger in total. I found no reliable gain.
 
-For 57 receivers, I fitted local velocities around a turn and measured retention as ln(exit speed / entry speed). Five receiver-disjoint folds compared fixed-penalty ridge models. Mean absolute error was 0.0547810 for conventional tests, 0.0565404 after adding entry speed and angle, and 0.0565550 after adding retention.
+For 57 receivers, I fitted local velocities around a turn and measured retention as ln(exit speed / entry speed). Five receiver-disjoint folds compared fixed-penalty ridge models.
 
-**What I learned.** The paired improvement was −0.0000146 log-ratio units. The conditional 95% interval [−0.0013223, +0.0012822] held predictions fixed. Before comparing clips, check that each captures the intended turn and exit. This is a proposed film check, not a player grade. The public notebook is an unexecuted source adaptation.
+Mean absolute error was 0.0547810 for conventional tests, 0.0565404 after adding entry speed and angle, and 0.0565550 after adding retention.
+
+**What I learned.** The paired improvement was −0.0000146 log-ratio units. The conditional 95% interval [−0.0013223, +0.0012822] held predictions fixed.
+
+Before comparing clips, check that each captures the intended turn and exit. This is a proposed film check, not a player grade. The public notebook is an unexecuted source adaptation.
 
 [Public source appendix, version 1](https://www.kaggle.com/code/blakegaucher/acma-combine-cut-speed-retention-v0-3-1?scriptVersionId=384710418) · Kaggle showed the writeup as submitted; public writeup access has not been verified.
 
