@@ -8,28 +8,57 @@
 
 I build tools for auditing AI claims and study how visual patterns transfer to new settings. I publish under **Ancient Immortal Art**.
 
-[Interactive portfolio](https://blake-gaucher.suedecarnation4.chatgpt.site) · [Studio storefront](https://blake-gaucher.suedecarnation4.chatgpt.site/store) · [Kaggle catalogue](https://github.com/blakegaucher/blakegaucher/blob/main/KAGGLE.md) · [12 interactive geometry examples](https://blake-gaucher.suedecarnation4.chatgpt.site/lab.html) · [Verify a claim](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html)
+## Explore the portfolio
+
+- [Interactive portfolio](https://blake-gaucher.suedecarnation4.chatgpt.site)
+- [Studio storefront](https://blake-gaucher.suedecarnation4.chatgpt.site/store)
+- [Kaggle catalogue](https://github.com/blakegaucher/blakegaucher/blob/main/KAGGLE.md)
+- [12 interactive geometry examples](https://blake-gaucher.suedecarnation4.chatgpt.site/lab.html)
+- [Verify a claim](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html)
+
+## Featured projects
 
 - **[AI Activity Receipt](https://github.com/blakegaucher/ai-activity-receipt)** · I build software for auditing AI agent actions. A receipt links the requested operation, its authorization, the recorded outcome and supporting evidence. [Inspect a simulated blocked action](https://github.com/blakegaucher/ai-activity-receipt/blob/main/examples/sample-receipt-human-readable.md).
+
 - **[JuliaFrame](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/README.md)** · I study how camera pose, scene geometry and measurement error affect what a viewer can infer. [Try a two-view depth calculation](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/development/relational_reference_v01/two-views.md).
+
 - **[101 Learn](https://blake-gaucher.suedecarnation4.chatgpt.site/101-learn)** · A video review workflow for comparing fixed frame checkpoints with cue-based review. The free worked example shows why unreviewed intervals should stay marked as gaps.
+
 - **[Kaggle research](https://www.kaggle.com/blakegaucher)** · Three submitted writeups and two scored entries on coding-agent audits, sports analytics, visual reasoning and integer-program synthesis. [Read the methods, results and limitations](https://github.com/blakegaucher/blakegaucher/blob/main/KAGGLE.md).
+
+## Try a research example
 
 **[What can a change of view prove?](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/theories/2026-12-18-what-a-view-can-prove.md)** A two-point alignment can predict a hidden third point. Permit a mirror image and a second answer fits. Explore 12 worked questions with equations, counterexamples and [reproducible checks](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/verification/2026-12-18-worked-checks.md).
 
-**Exploratory imaging and perception methods.** Can a change of scale imitate growth? [Compare two fictional imaging records](https://blake-gaucher.suedecarnation4.chatgpt.site/imaging.html). Can a cue increase reports without improving detection? [Explore pareidolia and response bias](https://blake-gaucher.suedecarnation4.chatgpt.site/perception.html).
+**Exploratory imaging and perception methods.**
+
+Can a change of scale imitate growth? [Compare two fictional imaging records](https://blake-gaucher.suedecarnation4.chatgpt.site/imaging.html).
+
+Can a cue increase reports without improving detection? [Explore pareidolia and response bias](https://blake-gaucher.suedecarnation4.chatgpt.site/perception.html).
 
 Both are research proposals with synthetic examples, not clinical tools. Please keep all patient information out of public discussions.
 
-**Try a review.** [Did the agent send the report?](https://blake-gaucher.suedecarnation4.chatgpt.site/#work) Make your call, then [inspect the evidence](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html#AIAR-01). For another example, try [Julia’s field guide on Hugging Face](https://huggingface.co/spaces/Ancient-immortal41/Julia-Field-Guide). It uses prepared answers and a fictional publishing decision.
+**Try a review.**
 
-[LinkedIn](https://www.linkedin.com/in/blake-gaucher-598998404/) · [Hugging Face profile](https://huggingface.co/Ancient-immortal41) · [Ancient Immortal Art on Instagram](https://www.instagram.com/ancientimmortalart/) · [Julia studio guide on Instagram](https://www.instagram.com/julia.ancientimmortalart/) · [Evidence and attribution](#how-to-credit-this-work)
+[Did the agent send the report?](https://blake-gaucher.suedecarnation4.chatgpt.site/#work) Make your call, then [inspect the evidence](https://blake-gaucher.suedecarnation4.chatgpt.site/verify.html#AIAR-01). For another example, try [Julia’s field guide on Hugging Face](https://huggingface.co/spaces/Ancient-immortal41/Julia-Field-Guide). It uses prepared answers and a fictional publishing decision.
 
-**Interested in working together?** I welcome replication reports, counterexamples and proposals for funded research in AI evaluation, computer vision and creative technology. [Propose a joint test on GitHub](https://github.com/blakegaucher/blakegaucher/issues) with a question and a public example. Please leave out confidential material.
+## Find me and verify my work
+
+- [LinkedIn](https://www.linkedin.com/in/blake-gaucher-598998404/)
+- [Hugging Face profile](https://huggingface.co/Ancient-immortal41)
+- [Ancient Immortal Art on Instagram](https://www.instagram.com/ancientimmortalart/)
+- [Julia studio guide on Instagram](https://www.instagram.com/julia.ancientimmortalart/)
+- [Evidence and attribution](#how-to-credit-this-work)
+
+## Interested in working together?
+
+I welcome replication reports, counterexamples and proposals for funded research in AI evaluation, computer vision and creative technology. [Propose a joint test on GitHub](https://github.com/blakegaucher/blakegaucher/issues) with a question and a public example. Please leave out confidential material.
 
 For a bounded review of a public release or pull request, see the [release evidence review pilot](https://blake-gaucher.suedecarnation4.chatgpt.site/#collaborate). The scope is agreed privately before any payment; this is documentary review, not certification or a security audit.
 
-[Reproduce the software checks](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/EXTERNAL-REPRODUCTION-HANDOFF.md) · [Evaluator pack](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/PROSPECTIVE-EVALUATOR-PACK.md) · [Security policy](https://github.com/blakegaucher/ai-activity-receipt/blob/main/SECURITY.md)
+- [Reproduce the software checks](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/EXTERNAL-REPRODUCTION-HANDOFF.md)
+- [Evaluator pack](https://github.com/blakegaucher/ai-activity-receipt/blob/main/docs/PROSPECTIVE-EVALUATOR-PACK.md)
+- [Security policy](https://github.com/blakegaucher/ai-activity-receipt/blob/main/SECURITY.md)
 
 ---
 
@@ -67,7 +96,11 @@ I use local object anchors and bounded program search to make candidate rules in
 
 I measured local retention as $\ln(v_{\mathrm{exit}}/v_{\mathrm{entry}})$. The outcome was each receiver’s median log speed ratio on eligible game routes. Models used Combine measurements only, with the same receivers held out for every comparison.
 
-Across **57 receivers**, adding retention to conventional tests, entry speed and turn angle moved mean absolute error from **0.0565404 to 0.0565550**. The paired improvement was **−0.0000146**. The conditional 95% interval ran from **−0.0013223 to +0.0012822** with predictions held fixed.
+Across **57 receivers**:
+
+- Adding retention to conventional tests, entry speed and turn angle moved mean absolute error from **0.0565404 to 0.0565550**.
+- The paired improvement was **−0.0000146**.
+- The conditional 95% interval ran from **−0.0013223 to +0.0012822** with predictions held fixed.
 
 The finding is inconclusive. It neither demonstrates equivalence nor supports a player grade.
 
@@ -81,17 +114,25 @@ The finding is inconclusive. It neither demonstrates equivalence nor supports a 
 
 **Scored · verified 25 December 2026 (Toronto)** · [Official competition leaderboard](https://www.kaggle.com/competitions/santa-2026/leaderboard)
 
-Kaggle reports a best accepted score of **313,865 instructions** for Ancient Immortal Art, down from the earlier accepted 423,956 (25.97% fewer instructions). This is a competition score, not an award. Leaderboard position changes over time. [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) is ongoing and has no official score as of 25 December 2026; it is excluded from scored-entry counts.
+Kaggle reports a best accepted score of **313,865 instructions** for Ancient Immortal Art, down from the earlier accepted 423,956 (25.97% fewer instructions). This is a competition score, not an award. Leaderboard position changes over time.
+
+[Name That LLM](https://www.kaggle.com/competitions/name-that-llm) is ongoing and has no official score as of 25 December 2026; it is excluded from scored-entry counts.
 
 ### JuliaFrame | public research notes
 
-My framework records three roles. The **Viewer** supplies the reference, the **Viewed** is the subject, and the **View-site** defines the conditions.
+My framework records three roles:
+
+- The **Viewer** supplies the reference.
+- The **Viewed** is the subject.
+- The **View-site** defines the conditions.
 
 With a calibrated camera, two different depths can produce the same first image. A second view can separate them if its predicted positions are farther apart than the combined error allowances.
 
 **What remains open.** The [earlier contour test](./juliaframe-research/verification/2026-11-29-prediction-audit.md) found that 0 of 20 candidate ovals passed all five withheld-segment checks. Natural-image recognition and predictions about concealed surfaces still need independent testing.
 
-[Mathematical comparisons and worked examples](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/theories/2026-12-18-what-a-view-can-prove.md) · [JuliaFrame research archive](./juliaframe-research/README.md) · [Two-view example](./juliaframe-research/development/relational_reference_v01/two-views.md)
+- [Mathematical comparisons and worked examples](https://github.com/blakegaucher/blakegaucher/blob/main/juliaframe-research/theories/2026-12-18-what-a-view-can-prove.md)
+- [JuliaFrame research archive](./juliaframe-research/README.md)
+- [Two-view example](./juliaframe-research/development/relational_reference_v01/two-views.md)
 
 ### Julia Dream Nexus
 
@@ -111,7 +152,9 @@ For prospective tests I aim to record predictions before the reveal, preserve ea
 
 ## How to credit this work
 
-[Dated research record](https://github.com/blakegaucher/blakegaucher/blob/7c24ab280eef956ad38956cb132fcb22af31d6e9/evidence/2026-12-11-public-checks.md) · Software checks, a missed timestamp and open hypotheses · [Public attribution receipt](https://github.com/blakegaucher/blakegaucher/blob/2c8deeb5766045fcbc402a51f4995163ab747f94/evidence/2026-12-16-public-attribution-receipt.md) · [Machine-readable claim index](https://github.com/blakegaucher/blakegaucher/blob/422d4d848cfa48bf4614b216f59b1b46501d0275/evidence/2026-12-16-public-claim-index.v1.1.json)
+- [Dated research record](https://github.com/blakegaucher/blakegaucher/blob/7c24ab280eef956ad38956cb132fcb22af31d6e9/evidence/2026-12-11-public-checks.md) · Software checks, a missed timestamp and open hypotheses
+- [Public attribution receipt](https://github.com/blakegaucher/blakegaucher/blob/2c8deeb5766045fcbc402a51f4995163ab747f94/evidence/2026-12-16-public-attribution-receipt.md)
+- [Machine-readable claim index](https://github.com/blakegaucher/blakegaucher/blob/422d4d848cfa48bf4614b216f59b1b46501d0275/evidence/2026-12-16-public-claim-index.v1.1.json)
 
 **[101 Learn activity receipt](https://github.com/blakegaucher/blakegaucher/blob/9905e535a125a5acf6cab19b2e356917acf3cd76/evidence/2026-12-20-101-learn-activity-receipt.md)** · Blake Gaucher’s public workflow definition, a reproducible clock example, and the scope of the proposed Time Dilation Code Sequencing Analysis study.
 
